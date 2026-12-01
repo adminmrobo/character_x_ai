@@ -35,15 +35,15 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;font
 <header><div class="wrap">
 <h1>캐릭터 × 인공지능</h1>
 <p class="sub">인공지능 모델 알고리즘을 활용한 이미지 제작 작업 — 가르는 눈과 그리는 손</p>
-<p class="by">글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a> · 제작 중</p>
+<p class="by">글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a> · v1.0(2026-12-01) · 그림은 차례로 채우는 중</p>
 </div></header>
 <main class="wrap">
 <p>공식만 외워서는 캐릭터를 계속 그릴 수 없습니다. 주판봇은 조수 하루와 함께, AI가 실제로 배우는 순서대로 <b>가르는 눈</b>과 <b>그리는 손</b>을 함께 수련합니다. 편마다 그 학습 방식으로 그림을 실제로 가르고 그리는 작은 엔진을 페이지 안에서 돌려 봅니다.</p>
 <div class="tracks">
-<div class="track"><h3>분류편 · 가르는 눈<span class="badge">제작 중</span></h3><p>모으고, 가르고, 검수한다</p>
-<ol><li>RULE BASE — 규칙으로 가르기</li><li>비지도·자기지도 — 모아서 정리하기</li><li>지도학습 — 판별기 만들기</li><li>강화학습 — 무엇부터 물어보고 검수할까</li><li>에이전트 — 검수 에이전트</li><li>자기 개선 — 자기 판정만 믿으면</li></ol></div>
-<div class="track"><h3>생성편 · 그리는 손<span class="badge">제작 중</span></h3><p>줄이고, 되살리고, 그린다</p>
-<ol><li>RULE BASE — 규칙으로 조립해 그리기</li><li>비지도·자기지도 — 얼굴 엔진으로 그리기</li><li>지도학습 — 이름표로 그리기, 노이즈에서 그림으로</li><li>강화학습 — 고쳐 그리기</li><li>에이전트 — 제작 에이전트</li><li>자기 개선 — 자기 그림만 되먹이면</li></ol></div>
+<div class="track"><h3><a href="https://adminmrobo.github.io/character_x_ai_classify/">분류편 · 가르는 눈</a><span class="badge">6편 완성</span></h3><p>모으고, 가르고, 검수한다</p>
+<ol start="0"><li><a href="https://adminmrobo.github.io/character_x_ai_classify/00_rule/">RULE BASE — 규칙으로 가르기</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/01_unsupervised/">비지도·자기지도 — 모아서 정리하기</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/02_supervised/">지도학습 — 판별기 만들기</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/03_reinforcement/">강화학습 — 무엇부터 물어보고 검수할까</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/04_agent/">에이전트 — 검수 에이전트</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/05_self_improve/">자기 개선 — 자기 판정만 믿으면</a></li></ol></div>
+<div class="track"><h3><a href="https://adminmrobo.github.io/character_x_ai_generate/">생성편 · 그리는 손</a><span class="badge">6편 완성</span></h3><p>줄이고, 되살리고, 그린다</p>
+<ol start="0"><li><a href="https://adminmrobo.github.io/character_x_ai_generate/00_rule/">RULE BASE — 규칙으로 조립해 그리기</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/">비지도·자기지도 — 얼굴 엔진으로 그리기</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/02_supervised/">지도학습 — 이름표로 그리기, 노이즈에서 그림으로</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/">강화학습 — 고쳐 그리기</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/04_agent/">에이전트 — 제작 에이전트</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/05_self_improve/">자기 개선 — 자기 그림만 되먹이면</a></li></ol></div>
 </div>
 <p class="note">읽는 순서: 분류 0 → 생성 0 → 분류 1 → 생성 1 → … → 분류 5 → 생성 5. 같은 번호에서는 그림을 숫자와 특징으로 보는 분류편을 먼저 읽습니다.</p>
 
@@ -64,6 +64,18 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;font
 <div class="out" id="demoA-out" aria-live="polite"></div>
 </div>
 <p class="note">끌거나 손가락으로 밀면 돌아갑니다. 키보드는 그림을 누른 뒤 화살표 키를 씁니다. 무리 짓기는 k-평균(무리 9개, 정해진 씨앗으로 시작), 이름표는 채점에만 씁니다.</p>
+<h2>시리즈의 결말 — 두 트랙이 같은 교훈으로 만난다</h2>
+<p>분류 5에서는 판별기가 스스로 붙인 이름표로만 다시 배우자 처음 실수가 굳고 드문 인물(박사)이 사라졌습니다(처방 없이 10세대 68.6%, 박사 맞힘 0%). 생성 5에서는 엔진이 자기가 그린 얼굴 가운데 그럴듯한 것만 되먹이자 얼굴의 퍼짐이 43.3%로 오그라들고 노을 자리가 비었습니다. 두 편 모두 사람 손을 조금 섞으면 — 헷갈리는 그림 묻기, 새 자료 섞기, 드문 것 고르기, 빈 곳 탐험 — 다시 넓어졌습니다(분류 5: 87.6% · 박사 77.0%, 생성 5: 퍼짐 87.8% · 노을 자리 28장).</p>
+<p>자동화는 되풀이를 맡고, 새 자료를 들이고 드문 것을 지키고 다음 인물을 어디에 세울지는 사람이 고민합니다. 공식도, 지도도, 판별기도, 에이전트도 다 도구입니다. 이 숫자들은 각 편의 작은 실험에서 나온 작업 요령이며, 조건(자기 결과만 되먹일 때, 사람 판단과 새 자료가 없을 때)을 함께 읽어야 합니다.</p>
+<table style="width:100%;border-collapse:collapse;font-size:14px;margin:12px 0">
+<tr style="background:var(--soft)"><th style="text-align:left;padding:6px">번호</th><th style="text-align:left;padding:6px">학습 방식</th><th style="text-align:left;padding:6px">분류편이 만든 것</th><th style="text-align:left;padding:6px">생성편이 만든 것</th></tr>
+<tr><td style="padding:6px">0</td><td>규칙</td><td>머리 색 규칙 판정기</td><td>부품 조립 엔진</td></tr>
+<tr><td style="padding:6px">1</td><td>비지도·자기지도</td><td>정리 엔진(지문·무리·이상한 그림)</td><td>얼굴 엔진(줄였다 되살리기, 빈 자리)</td></tr>
+<tr><td style="padding:6px">2</td><td>지도학습</td><td>판별기(로지스틱·이웃·나무·작은 신경망)</td><td>이름표 평균·대조 학습·작은 확산 엔진</td></tr>
+<tr><td style="padding:6px">3</td><td>강화학습</td><td>고르는 엔진(능동학습·슬롯머신·Q-러닝)</td><td>고치는 화가(선호 점수·보상 해킹·벌점)</td></tr>
+<tr><td style="padding:6px">4</td><td>에이전트</td><td>검수 에이전트</td><td>제작 에이전트</td></tr>
+<tr><td style="padding:6px">5</td><td>자기 개선</td><td>가짜 이름표 세대 실험</td><td>자기 그림 되먹이기 세대 실험</td></tr>
+</table>
 </main>
 <footer><div class="wrap">
 자료: 연구실 갤러리·표정 라이브러리의 인물 한 명짜리 그림 1,447장(MONEY-ROBO 제외). 특징 추출: ResNet-50(He 외 2016), ImageNet 학습 가중치(timm). 무리 짓기: k-평균(MacQueen 1967), 시작점 k-평균++(Arthur·Vassilvitskii 2007). 3D 공간 엔진은 이 시리즈에서 새로 작성했습니다.
