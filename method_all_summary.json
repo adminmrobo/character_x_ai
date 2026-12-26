@@ -1,0 +1,12 @@
+{
+ "volumes": 6,
+ "repos": [
+  "character_x_ai",
+  "drawing_lab_07",
+  "character_x_ai_classify",
+  "character_x_ai_generate",
+  "drawing_lab_prompt_design_00",
+  "fruitfly-lab-expressions-for-image-prompt"
+ ],
+ "jobs": 9
+}
