@@ -1,0 +1,108 @@
+1 Which AI method fits which job? — Character Design Hall 2 summary
+2 Using the experiments in Hall 2, we sum up which AI method suits each of 9 jobs in sorting and drawing characters.
+4 Which AI method fits which job?
+5 Character × AI|· Summary
+6 Ask first|Find by job|Lessons from failure|The human hand|Read on with Hall 1
+7 Summary of 6 works in Hall 2
+8 Which AI method<br>fits which job?
+9 Criteria you can put into words go to <b>rules</b>. When words fall short, <b>show the AI pictures and let it learn</b>. AI handles the repetition, while <b>looking after rare cases and making the final choice stay with people</b>.
+10 By Ahn Sangsun (CEO, M-Robo Inc.) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">About the author</a> · 2026-12-26 · v1.0
+11 The lab members look over character cards on the inspection line, one by one
+12 Ask just three things before you start
+13 <b>Can you put the criteria into words?</b>If you can write something like “red hair means Haru,” start with <strong>rules</strong>.
+14 <b>Do you have labeled pictures?</b>If so, let the AI <strong>learn from the labels</strong>. If not, first <strong>gather similar ones together</strong>.
+15 <b>Does it need to improve by revising?</b>If good and bad can be scored, have it <strong>revise while watching the score</strong>. If there are several steps, set their order and where to stop.
+16 Find your method by job
+17 Tap a line to see the reason, the experiment result, and what to watch out for.
+18 When you sort and check pictures
+19 Sorting pictures with clear criteria|Rules written by people
+20 The Art Teacher draws an arrow on the board from a pink square to Haru’s face
+21 If you can say it in words, like ‘red hair means Haru,’ rules are the quickest way. You can also see right away why a picture was sorted that way.
+22 E:Three rules got 425 of 537 face pictures right. They got 27 wrong and left 85 as ‘unknown.’
+23 C:Rules built on color lose their power on black-and-white pictures. Of 4 black-and-white comic pictures, 2 came out ‘unknown.’
+25 Tidying up a pile of pictures|Gathering without labels (unsupervised learning)
+26 Haru, Sia, and Moa high-five after clearing out the duplicate pictures
+27 Even without labels, similar pictures can be grouped. Duplicates are also removed at this step.
+28 E:We found 12 duplicates among 567 reference pictures. Checking by eye turned up five more sets.
+29 C:AI does not name the groups for you. People look at them and give them names.
+31 Finding pictures that stand out|Finding what is far from normal (anomaly detection)
+32 Haru and the Doctor turn the pages of an album full of normal pictures
+33 Show it plenty of our own pictures, and it picks out the ones that are far from them.
+34 E:The score for telling outside pictures apart was 0.991. A score of 1 is perfect, and 0.5 is no better than a coin toss.
+35 C:It does not tell you what the problem is. Among outside pictures, the score for picking the revealing ones was only 0.68.
+37 Telling who is in the picture|Learning from labels (supervised learning)
+38 The review panel puts labels on cards while the Doctor notes whether they agree
+39 With labeled pictures, AI finds the boundaries by itself. No picture is left as ‘unknown.’
+40 E:On the same kind of face pictures, rules written by people got 79.1% right, and a learned question tree got 90.0%.
+41 C:It is weak on pictures it has not learned. When action pictures were left out of training, results on action pictures fell to 89.7% for the neural network and 76.9% for the nearest-neighbor method.
+43 Choosing which pictures to label|Asking about the confusing ones first (the idea behind reinforcement learning)
+44 Sia and the Doctor hesitate in front of a scale that is almost level
+45 Labeling takes human effort. Ask first about the pictures the AI is least sure of, and it learns more from the same effort.
+46 E:With the same 20 questions, asking at random gave 77.8%, and asking about the confusing ones first gave 82.2%.
+47 C:Set the reward badly, and you end up with a check that finds only the easy failures.
+49 When you draw and revise pictures
+50 Drawing the character you asked for|Learning with labels (supervised learning)
+51 Haru brushes away swirling sand, and Sia’s face appears
+52 An AI that learned pictures together with labels draws toward the character you ask for.
+53 E:When allowed to ignore the request, only 31.1% came out as that character. When made to follow it the right amount, 99~100% did.
+54 C:Push the request too hard, and the result moves away from a real face instead.
+56 Creating a new character|Finding an empty spot on a map of similar faces (unsupervised learning)
+57 Sia and the Fruit Fly look at a faint draft of a face
+58 Line up faces by how alike they are, and you will see spots where no one stands. A new character starts from there.
+59 E:This is how we created Noeul, the one-day part-timer.
+60 C:AI draws from where common faces are. Choosing a rare spot is up to people.
+62 Fixing a drawn face|Revising while watching a score (reinforcement learning)
+63 Haru walks along round stepping stones, moving away from the original picture
+64 Even without a correct answer picture, a score lets you improve little by little.
+65 E:Chasing only the score, the face fell apart even at 100%. With a small penalty for drifting from the original, the score was 89.6%, and the drift shrank from 34.4 to 8.6.
+66 C:A high score does not mean a good picture. Place it next to the original and look.
+68 Handing over several steps at once|Setting the order and stopping points (agent)
+69 Noeul hands a revised picture to the review panel
+70 Drawing, checking, and fixing are joined into one flow. It calls the tools built earlier in order and stops where you decide.
+71 E:Fixing one spot at a time took 8 checks, but the expressions stayed alive. Fixing everything at once finished in 3, but the range of expression shrank from 1.00 to 0.34.
+72 C:Before anything that cannot be undone, such as deleting, always have it get a person’s approval.
+74 Eight things our failed experiments taught us
+75 You can never write all the rules
+76 With 5 features and 4 values each, there are 1,024 combinations. Even 100 rules cover only 9.8% of them.
+78 The order of rules changes the result
+79 With the same three rules, changing only the order cut the number of correct pictures from 425 to 326.
+81 A 100 in practice is not real skill
+82 A question tree that got every practice picture right scored 85.5% on pictures it had never seen. Keep test pictures separate.
+84 The face with a perfect score fell apart
+85 The AI that gives scores knows only the boundaries it learned. It does not know whether a picture is good.
+86 Confidence is not accuracy
+87 When it relearned only from its own judgments, confidence rose from 0.588 to 0.762 while accuracy fell from 78.4% to 63.5%.
+89 It cannot see its own mistakes
+90 Asked to recheck 23 wrong labels, the same AI found none of them. A different tool found 14.
+92 Rare characters disappear first
+93 The Doctor, who had only one label, was no longer recognized at all after three rounds.
+94 Cutting work too fine slows it down
+95 Splitting one job into three pieces raised the handover notes from 6 to 18. These numbers are examples for explanation.
+97 A little human help makes a difference
+98 When AI relearns only from its own results, it gradually hardens in one direction. With people stepping in a little, both experiments recovered.
+99 How often the sorting AI was right
+100 Learning alone
+101 With people
+102 Results after ten rounds. Each round added 5 rechecked pictures, 5 new labels, and 5 confusing pictures to ask about, 15 in all. The Doctor, who had been at 0%, also came back to 77.0%.
+103 How much variety of faces the drawing AI kept
+106 Measured after twenty rounds, with the starting variety set at 100%. We mixed in 10% new pictures, 20% pictures chosen by people, and 5% searching for empty spots.
+107 If hands are short, start by asking about <b>5 confusing pictures</b>. That alone raised 68.6% to 83.0%.
+108 Read on with Hall 1
+109 Hall 1 covers how to ask for a single picture, and Hall 2 covers how to sort and fix pictures once you have many. In real work, they follow this order.
+110 Choose how to ask.|Leave positions to the structure guide, and mood and art style to the text.|Hall 1 summary
+111 Break down a picture you like.|Write it down in parts such as pose, hair, camera and light, clothes, and expression, then turn that into a prompt.|Understanding image generation through structure
+112 Practice with examples.|For each picture, compare the breakdown notes, the prompt, and the result.|Breaking down a single picture
+113 When pictures pile up, use the methods of Hall 2.|Remove duplicates, find the ones that stand out, and fix one spot at a time.|Find by job
+114 See the Hall 1 summary|See the Hall 2 contents
+115 What to keep in mind when reading these results
+116 These are small experiments with the lab’s own characters. The numbers may differ for other pictures or larger models.
+117 Each experiment used different pictures and tasks. Do not compare percentages from different lines with each other.
+118 The 79.1% for rules was measured on all 537 faces, and the 90.0% for the question tree on test pictures kept separate.
+119 The drawing experiments used a small face engine made by the lab. They do not measure drawing tools on the market.
+120 All characters are adults. Character names, settings, and pictures may not be used without permission from the copyright holder, Ahn Sangsun.
+121 Hall 2 contents|Classification|Generation|Unsupervised learning
+c See Classification {n}
+g See Generation {n}
+u See Unsupervised Learning, Part 7
+E In the experiment:
+C Watch out

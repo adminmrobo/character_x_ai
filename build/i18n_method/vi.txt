@@ -1,0 +1,108 @@
+1 Việc nào nên dùng phương pháp AI nào? — Tổng kết Phòng 2 Thiết kế nhân vật
+2 Dựa trên các thí nghiệm ở Phòng 2, chúng tôi tổng kết phương pháp AI phù hợp cho 9 việc phân loại và vẽ nhân vật.
+4 Việc nào nên dùng phương pháp AI nào?
+5 Nhân vật × AI|· Tổng kết
+6 Hỏi trước|Gợi ý theo việc|Bài học từ thất bại|Bàn tay con người|Đọc tiếp cùng Phòng 1
+7 Tổng kết chung 6 phần của Phòng 2
+8 Việc nào nên dùng<br>phương pháp AI nào?
+9 Tiêu chí nào viết được thành lời thì giao cho <b>quy tắc</b>. Khó viết thành lời thì <b>cho AI xem tranh để học</b>. Việc lặp lại để AI làm, còn <b>để ý những trường hợp hiếm và chọn lần cuối là việc của con người</b>.
+10 Bài viết · Ahn Sangsun (Giám đốc điều hành M-Robo) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">Giới thiệu tác giả</a> · 2026-12-26 · v1.0
+11 Các thành viên phòng nghiên cứu lần lượt xem những thẻ nhân vật trên bàn kiểm tra
+12 Trước khi bắt đầu, chỉ cần hỏi ba điều
+13 <b>Có viết được tiêu chí thành lời không?</b>Nếu viết được như “tóc đỏ là Haru” thì bắt đầu bằng <strong>quy tắc</strong>.
+14 <b>Có tranh đã gắn nhãn không?</b>Nếu có, hãy cho AI <strong>học từ nhãn</strong>. Nếu không, trước tiên hãy <strong>gom những tranh giống nhau</strong>.
+15 <b>Có cần sửa dần cho tốt hơn không?</b>Nếu chấm được điểm tốt xấu, hãy để AI <strong>vừa nhìn điểm vừa sửa</strong>. Nếu có nhiều bước, hãy định sẵn thứ tự và chỗ dừng.
+16 Tìm theo việc bạn muốn làm
+17 Nhấn vào từng dòng để xem lý do, kết quả thí nghiệm và điều cần lưu ý.
+18 Khi phân loại và kiểm tra tranh
+19 Phân loại tranh có tiêu chí rõ ràng|Quy tắc do người viết
+20 Họa sư vẽ mũi tên trên bảng nối ô vuông hồng với khuôn mặt Haru
+21 Nếu viết được thành lời như ‘tóc đỏ là Haru’ thì quy tắc là cách nhanh nhất. Bạn cũng thấy ngay vì sao tranh được phân loại như vậy.
+22 E:ba dòng quy tắc đoán đúng 425 trong 537 tranh khuôn mặt. Có 27 tranh sai và 85 tranh là ‘không biết’.
+23 C:Quy tắc dựa trên màu sắc mất tác dụng với tranh đen trắng. Trong 4 tranh truyện đen trắng có 2 tranh là ‘không biết’.
+25 Sắp xếp số tranh đã tích lại|Gom không cần nhãn (học không giám sát)
+26 Haru, Sia và Moa đập tay nhau sau khi xóa hết tranh trùng
+27 Không có nhãn vẫn gom được những tranh giống nhau. Tranh trùng cũng được xóa ở bước này.
+28 E:trong 567 tranh tham khảo, chúng tôi tìm thấy 12 tranh trùng. Nhìn bằng mắt còn thấy thêm năm nhóm nữa.
+29 C:AI không đặt tên cho các nhóm. Con người xem rồi đặt tên.
+31 Tìm tranh khác thường|Tìm thứ khác xa bình thường (phát hiện bất thường)
+32 Haru và Tiến sĩ lật cuốn sách đầy những tranh bình thường
+33 Chỉ cần cho AI xem thật nhiều tranh của mình, nó sẽ chọn ra những tranh khác xa.
+34 E:điểm nhận ra tranh từ bên ngoài là 0.991. Điểm 1 là hoàn hảo, còn 0.5 thì chẳng khác gì tung đồng xu.
+35 C:AI không cho biết vấn đề nằm ở đâu. Trong số tranh bên ngoài, điểm chọn ra tranh hở hang chỉ đạt 0.68.
+37 Nhận ra tranh vẽ ai|Học từ nhãn (học có giám sát)
+38 Nhóm đánh giá dán nhãn lên thẻ, còn Tiến sĩ ghi lại xem các nhãn có khớp nhau không
+39 Có tranh đã gắn nhãn thì AI tự tìm ra ranh giới. Cũng không còn tranh nào bị để là ‘không biết’.
+40 E:trên cùng loại tranh khuôn mặt, quy tắc do người viết đúng 79.1%, còn cây câu hỏi do học mà có đúng 90.0%.
+41 C:AI yếu với những tranh chưa học. Khi bỏ tranh hành động ra khỏi phần học, kết quả trên tranh hành động giảm còn 89.7% với mạng nơ-ron và 76.9% với cách hỏi láng giềng gần nhất.
+43 Chọn tranh để gắn nhãn|Hỏi những tranh dễ nhầm trước (nguyên lý học tăng cường)
+44 Sia và Tiến sĩ phân vân trước chiếc cân gần như thăng bằng
+45 Gắn nhãn tốn công sức con người. Hỏi trước những tranh AI phân vân nhất thì cùng công sức đó, AI học được nhiều hơn.
+46 E:cùng hỏi 20 lần, hỏi ngẫu nhiên đạt 77.8%, hỏi tranh dễ nhầm trước đạt 82.2%.
+47 C:Đặt phần thưởng không khéo thì việc kiểm tra chỉ tìm ra những lỗi dễ thấy.
+49 Khi vẽ và sửa tranh
+50 Vẽ đúng nhân vật được yêu cầu|Học cùng với nhãn (học có giám sát)
+51 Haru dùng cọ gạt làn gió cát, khuôn mặt Sia hiện ra
+52 AI đã học tranh cùng với nhãn sẽ vẽ gần với nhân vật được yêu cầu.
+53 E:khi để AI bỏ qua yêu cầu, chỉ 31.1% ra đúng nhân vật; khi cho làm theo vừa phải, tỉ lệ là 99~100%.
+54 C:Ép theo yêu cầu quá mạnh thì kết quả lại càng xa khuôn mặt thật.
+56 Tạo nhân vật mới|Tìm chỗ trống trên bản đồ những khuôn mặt giống nhau (học không giám sát)
+57 Sia và Ruồi giấm ngắm bản phác khuôn mặt mờ nhạt
+58 Xếp các khuôn mặt theo độ giống nhau, bạn sẽ thấy những chỗ chưa có ai. Nhân vật mới bắt đầu từ đó.
+59 E:Noeul, người làm thêm một ngày, được tạo ra theo cách này.
+60 C:AI thường lấy tranh từ phía những khuôn mặt phổ biến. Chọn chỗ hiếm là việc của con người.
+62 Sửa khuôn mặt đã vẽ|Vừa nhìn điểm vừa sửa (học tăng cường)
+63 Haru bước trên những phiến đá tròn, đi xa dần bức tranh ban đầu
+64 Dù không có tranh đáp án, chỉ cần có điểm là vẫn sửa dần được.
+65 E:chỉ chạy theo điểm thì đạt 100% mà khuôn mặt vẫn vỡ. Khi trừ điểm nhẹ lúc đi xa hình gốc, điểm là 89.6%, còn mức lệch khỏi hình gốc giảm từ 34.4 xuống 8.6.
+66 C:Điểm cao không có nghĩa là tranh đẹp. Hãy đặt cạnh hình gốc để so sánh.
+68 Giao nhiều bước cùng lúc|Định thứ tự và chỗ dừng (tác nhân)
+69 Noeul đưa bức tranh đã sửa cho nhóm đánh giá
+70 Vẽ, kiểm tra và sửa được nối thành một dòng việc. AI lần lượt gọi các công cụ đã làm trước đó và dừng ở chỗ đã định.
+71 E:mỗi lần chỉ sửa một chỗ thì phải kiểm tra 8 lần, nhưng nét mặt vẫn sống động. Sửa tất cả cùng lúc thì 3 lần là xong, nhưng độ rộng của nét mặt giảm từ 1.00 xuống 0.34.
+72 C:Trước những việc không thể hoàn tác như xóa, nhất định phải để AI xin phép con người.
+74 Tám điều rút ra từ những thí nghiệm thất bại
+75 Không thể viết hết mọi quy tắc
+76 Có 5 đặc điểm, mỗi đặc điểm 4 giá trị thì thành 1,024 trường hợp. Viết 100 dòng quy tắc cũng chỉ bao được 9.8%.
+78 Thứ tự quy tắc cũng làm đổi kết quả
+79 Vẫn ba dòng quy tắc ấy, chỉ đổi thứ tự xét mà số tranh đúng giảm từ 425 xuống 326.
+81 Luyện tập được 100 điểm chưa phải là giỏi
+82 Cây câu hỏi đoán đúng mọi tranh luyện tập, nhưng với tranh mới gặp chỉ đạt 85.5%. Hãy để riêng tranh dùng để kiểm tra.
+84 Khuôn mặt đạt điểm tuyệt đối lại vỡ
+85 AI chấm điểm chỉ biết ranh giới nó đã học. Nó không biết tranh có đẹp hay không.
+86 Tự tin và chính xác là hai chuyện khác nhau
+87 Khi chỉ học lại từ phán đoán của chính mình, độ tự tin tăng từ 0.588 lên 0.762, còn độ chính xác giảm từ 78.4% xuống 63.5%.
+89 Lỗi của mình thì mình không thấy
+90 Cho chính AI đó kiểm tra lại 23 nhãn sai, nó không tìm ra nhãn nào. Một công cụ khác tìm được 14 nhãn.
+92 Nhân vật hiếm biến mất trước tiên
+93 Tiến sĩ chỉ có một nhãn, nên sau ba lượt không còn được nhận ra nữa.
+94 Chia quá nhỏ thì chậm đi
+95 Khi chia một việc thành ba mảnh, số ghi chú bàn giao tăng từ 6 lên 18 lần. Những con số này là ví dụ để giải thích.
+97 Thêm một chút bàn tay con người là khác hẳn
+98 Nếu AI chỉ học lại từ kết quả của chính mình, nó dần cứng lại về một phía. Khi con người tham gia một chút, cả hai thí nghiệm đều hồi phục.
+99 Tỉ lệ đoán đúng của AI phân loại tranh
+100 Học một mình
+101 Cùng con người
+102 Kết quả sau mười lượt lặp lại. Mỗi lượt thêm xem lại, nhãn mới và hỏi tranh dễ nhầm, mỗi loại 5 tranh, tổng cộng 15 tranh. Tiến sĩ từ 0% cũng trở lại 77.0%.
+103 Độ đa dạng khuôn mặt còn lại ở AI vẽ tranh
+106 Giá trị đo sau hai mươi lượt lặp lại, lấy độ đa dạng ban đầu là 100%. Chúng tôi trộn thêm 10% tranh mới, 20% tranh do người chọn và 5% tìm chỗ trống.
+107 Nếu thiếu người, hãy hỏi trước <b>5 tranh dễ nhầm nhất</b>. Chỉ vậy thôi đã nâng 68.6% lên 83.0%.
+108 Đọc tiếp cùng Phòng 1
+109 Phòng 1 nói về cách yêu cầu một bức tranh, còn Phòng 2 nói về cách phân loại và sửa khi đã có nhiều tranh. Khi làm thật, công việc nối tiếp theo thứ tự này.
+110 Chọn cách yêu cầu.|Giao vị trí cho sơ đồ cấu trúc, cảm giác và phong cách vẽ cho câu chữ.|Tổng kết Phòng 1
+111 Tách bức tranh mình thích ra để đọc.|Ghi riêng từng phần như tư thế, tóc, máy ảnh và ánh sáng, quần áo, nét mặt, rồi chuyển thành lời nhắc.|Hiểu việc tạo ảnh qua cấu trúc
+112 Luyện tập cùng ví dụ.|Với mỗi tranh, hãy so sánh bản ghi phân tích, lời nhắc và kết quả.|Phân tích cấu trúc một bức tranh
+113 Khi tranh đã nhiều, hãy dùng các cách của Phòng 2.|Xóa tranh trùng, tìm tranh khác thường và sửa từng chỗ một.|Gợi ý theo việc
+114 Xem tổng kết Phòng 1|Xem mục lục Phòng 2
+115 Điều cần lưu ý khi đọc các kết quả này
+116 Đây là những thí nghiệm nhỏ với nhân vật của phòng nghiên cứu. Với tranh khác hoặc mô hình lớn, con số có thể khác đi.
+117 Mỗi thí nghiệm dùng tranh và bài toán khác nhau. Đừng so sánh trực tiếp phần trăm ở các dòng khác nhau.
+118 Con số 79.1% của quy tắc được đo trên toàn bộ 537 khuôn mặt, còn 90.0% của cây câu hỏi được đo trên tranh kiểm tra để riêng.
+119 Các thí nghiệm vẽ dùng một động cơ khuôn mặt nhỏ do phòng nghiên cứu tự làm. Đây không phải là số đo trực tiếp các công cụ vẽ trên thị trường.
+120 Tất cả nhân vật đều là người trưởng thành. Không được dùng tên, thiết lập và hình ảnh nhân vật khi chưa có sự cho phép của chủ sở hữu bản quyền Ahn Sangsun.
+121 Mục lục Phòng 2|Phần phân loại|Phần sinh ảnh|Phần học không giám sát
+c Xem ở Phần phân loại {n}
+g Xem ở Phần sinh ảnh {n}
+u Xem ở Phần học không giám sát, chương 7
+E Trong thí nghiệm,
+C Lưu ý

@@ -1,0 +1,108 @@
+1 Qaysi ishga qaysi AI usuli mos? — Personaj dizayni, 2-zal xulosasi
+2 Personajlarni ajratish va chizishga oid 9 ta ishga qaysi AI usuli mosligini 2-zal tajribalari asosida jamladik.
+4 Qaysi ishga qaysi AI usuli mos?
+5 Personaj × AI|· Umumiy xulosa
+6 Avval soʻraymiz|Ish boʻyicha tavsiya|Xatolardan saboq|Inson qoʻli|1-zal bilan birga oʻqish
+7 2-zaldagi 6 ta ish boʻyicha umumiy xulosa
+8 Qaysi ishga<br>qaysi AI usuli mos?
+9 Soʻz bilan yozish mumkin boʻlgan mezonni <b>qoidaga</b> topshiramiz. Yozish qiyin boʻlsa, <b>rasm koʻrsatib oʻrgatamiz</b>. Takrorlanadigan ishni AI bajaradi, <b>kam uchraydigan holatlarga eʼtibor berish va oxirgi tanlov esa insonda qoladi</b>.
+10 Matn: Ahn Sangsun (M-Robo kompaniyasi rahbari) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">Muallif haqida</a> · 2026-12-26 · v1.0
+11 Laboratoriya aʼzolari tekshiruv stolidagi personaj kartochkalarini birma-bir koʻrib chiqmoqda
+12 Boshlashdan oldin faqat uchta savol beramiz
+13 <b>Mezonni soʻz bilan yozsa boʻladimi?</b> «Sochi qizil boʻlsa, Haru» deb yozish mumkin boʻlsa, <strong>qoidadan</strong> boshlaymiz.
+14 <b>Yorliq qoʻyilgan rasmlar bormi?</b> Bor boʻlsa, <strong>yorliqlardan oʻrgatamiz</strong>. Boʻlmasa, avval <strong>oʻxshashlarini toʻplaymiz</strong>.
+15 <b>Tuzatib borib yaxshilash kerakmi?</b> Yaxshi-yomonini ball bilan baholash mumkin boʻlsa, <strong>ballga qarab tuzattiramiz</strong>. Bosqichlar koʻp boʻlsa, tartibini va qayerda toʻxtashni belgilaymiz.
+16 Qilmoqchi boʻlgan ishingiz boʻyicha toping
+17 Qatorni bossangiz, sababi, tajriba natijasi va ehtiyot boʻlish kerak joyi ochiladi.
+18 Rasmlarni ajratish va tekshirishda
+19 Mezoni aniq rasmlarni ajratish|Inson yozgan qoida
+20 Rassom oʻqituvchi doskada pushti kvadrat bilan Haruning yuzini strelka orqali bogʻlamoqda
+21 «Sochi qizil boʻlsa, Haru» kabi soʻz bilan yozish mumkin boʻlsa, qoida eng tez usul. Nega shunday ajratilgani ham darrov koʻrinadi.
+22 E:uch qatorli qoida 537 ta yuz rasmidan 425 tasini toʻgʻri topdi. 27 tasi xato, 85 tasi «nomaʼlum» boʻldi.
+23 C:Rangga asoslangan qoida oq-qora rasmda kuchini yoʻqotadi. 4 ta oq-qora komiksdan 2 tasi «nomaʼlum» chiqdi.
+25 Yigʻilib qolgan rasmlarni tartiblash|Yorliqsiz toʻplash (nazoratsiz oʻrganish)
+26 Takroriy rasmlarni oʻchirgach, Haru, Sia va Moa qoʻl urishtirmoqda
+27 Yorliq boʻlmasa ham, oʻxshash rasmlarni birga toʻplash mumkin. Bir xil rasmlar ham shu bosqichda oʻchiriladi.
+28 E:567 ta namuna rasmdan 12 ta takroriy rasm topildi. Koʻz bilan qaraganda yana beshta toʻplam chiqdi.
+29 C:Toʻplamlarga AI nom bermaydi. Inson koʻrib, nom qoʻyadi.
+31 Ajralib turgan rasmni topish|Odatdagidan uzogʻini topish (anomaliyani aniqlash)
+32 Haru va Doktor oddiy rasmlar toʻla albomni varaqlamoqda
+33 Faqat oʻz rasmlarimizdan koʻp koʻrsatsak, ulardan uzoq rasmlarni ajratib beradi.
+34 E:begona rasmni ajratish bali 0.991 boʻldi. 1 — mukammal, 0.5 esa tanga tashlash bilan bir xil.
+35 C:Muammo nimadaligini aytmaydi. Begona rasmlar ichidan ochiqroq kiyimli rasmlarni tanlash bali atigi 0.68 boʻldi.
+37 Rasmda kim ekanini aniqlash|Yorliqlardan oʻrganish (nazoratli oʻrganish)
+38 Baholovchilar kartochkalarga yorliq qoʻymoqda, Doktor ular mos kelishini yozib bormoqda
+39 Yorliqli rasmlar boʻlsa, AI chegarani oʻzi topadi. «Nomaʼlum» boʻlib qoladigan rasm ham boʻlmaydi.
+40 E:bir xil turdagi yuz rasmlarida inson yozgan qoida 79.1%, oʻrganib tuzilgan savollar daraxti 90.0% toʻgʻri topdi.
+41 C:Oʻrganmagan rasmlarida kuchsiz. Harakatli rasmlarsiz oʻrgatilganda, shunday rasmlarda neyron tarmoq 89.7% ga, eng yaqin qoʻshnilar usuli 76.9% ga tushdi.
+43 Yorliq qoʻyiladigan rasmni tanlash|Avval ikkilantirganini soʻrash (mustahkamlovchi oʻrganish tamoyili)
+44 Sia va Doktor deyarli teng turgan tarozi oldida ikkilanmoqda
+45 Yorliq qoʻyish inson mehnatini talab qiladi. AI eng koʻp ikkilangan rasmlardan boshlab soʻrasak, shu mehnat bilan koʻproq oʻrganadi.
+46 E:bir xil 20 ta savolda tasodifiy soʻralsa 77.8%, ikkilantirganidan boshlab soʻralsa 82.2% boʻldi.
+47 C:Mukofot notoʻgʻri belgilansa, faqat oson xatolarni topadigan tekshiruv boʻlib qoladi.
+49 Rasmni chizish va tuzatishda
+50 Soʻralgan personajni chizish|Yorliq bilan birga oʻrganish (nazoratli oʻrganish)
+51 Haru moʻyqalam bilan qum shamolini surganda, Sianing yuzi koʻrinadi
+52 Rasm va yorliqni birga oʻrgangan AI soʻralgan personajga yaqin chizadi.
+53 E:soʻrovni eʼtiborsiz qoldirganda atigi 31.1% oʻsha personaj chiqdi, meʼyorida amal qildirilganda 99~100% boʻldi.
+54 C:Soʻrovni haddan ortiq kuchaytirsak, natija haqiqiy yuzdan aksincha uzoqlashadi.
+56 Yangi personaj yaratish|Oʻxshash yuzlar xaritasidan boʻsh joy topish (nazoratsiz oʻrganish)
+57 Sia va Meva pashshasi xira yuz qoralamasiga qarab turibdi
+58 Yuzlarni oʻxshashligi boʻyicha tersak, hech kim yoʻq joylar koʻrinadi. Yangi personaj oʻsha joydan boshlanadi.
+59 E:bir kunlik yordamchi Noeul shu usulda yaratildi.
+60 C:AI rasmni koʻp uchraydigan yuzlar tomonidan oladi. Kam uchraydigan joyni tanlash insonning ishi.
+62 Chizilgan yuzni tuzatish|Ballga qarab tuzatish (mustahkamlovchi oʻrganish)
+63 Haru dumaloq toshlar ustidan yurib, asl rasmdan uzoqlashmoqda
+64 Toʻgʻri javob rasmi boʻlmasa ham, ball boʻlsa, oz-ozdan tuzatib borish mumkin.
+65 E:faqat ball ortidan quvilganda, 100% olinsa ham yuz buzilib ketdi. Asl koʻrinishdan uzoqlashgani uchun ozgina jarima qoʻshilganda ball 89.6% boʻldi, asl koʻrinishdan uzoqlashish esa 34.4 dan 8.6 ga kamaydi.
+66 C:Ball yuqori boʻlgani rasm yaxshi degani emas. Asl koʻrinishi bilan yonma-yon qoʻyib koʻramiz.
+68 Bir nechta bosqichni birdan topshirish|Tartib va toʻxtash joyini belgilash (agent)
+69 Noeul baholovchilarga tuzatilgan rasmni uzatmoqda
+70 Chizish, tekshirish va tuzatishni bitta oqimga ulaymiz. Avval tayyorlangan vositalarni tartib bilan chaqiradi va belgilangan joyda toʻxtaydi.
+71 E:har safar bitta joy tuzatilganda 8 marta tekshirildi, lekin ifoda jonli qoldi. Hammasi birdan tuzatilganda 3 martada tugadi, ammo ifoda kengligi 1.00 dan 0.34 ga qisqardi.
+72 C:Oʻchirish kabi ortga qaytarib boʻlmaydigan ish oldidan albatta inson ruxsatini olsin.
+74 Muvaffaqiyatsiz tajribalar oʻrgatgan sakkiz narsa
+75 Qoidalarni oxirigacha yozib boʻlmaydi
+76 5 ta belgining har birida 4 tadan qiymat boʻlsa, 1,024 ta holat chiqadi. 100 qator qoida yozilsa ham, atigi 9.8% ini qamraydi.
+78 Qoidalarning tartibi ham natijani oʻzgartiradi
+79 Oʻsha uch qator qoidaning faqat tartibi oʻzgarganda, toʻgʻri topilgan rasmlar 425 tadan 326 taga kamaydi.
+81 Mashqdagi 100 ball mahorat emas
+82 Mashq rasmlarining hammasini topgan savollar daraxti birinchi marta koʻrgan rasmlarda 85.5% oldi. Sinov rasmlarini alohida ajratib qoʻyamiz.
+84 Toʻliq ball olgan yuz buzilib ketdi
+85 Ball qoʻyadigan AI faqat oʻrgangan chegarasini biladi. Rasm yaxshimi yoki yoʻqmi, bilmaydi.
+86 Ishonch va aniqlik boshqa-boshqa narsa
+87 Faqat oʻz hukmidan qayta oʻrganganda, ishonch 0.588 dan 0.762 ga oshdi, aniqlik esa 78.4% dan 63.5% ga tushdi.
+89 Oʻz xatosini oʻzi koʻrmaydi
+90 Xato qoʻyilgan 23 ta yorliqni oʻsha AIga qayta tekshirtirganda, birortasini ham topmadi. Boshqa vosita 14 tasini topdi.
+92 Avval kam uchraydigan personajlar yoʻqoladi
+93 Bittagina yorligʻi boʻlgan Doktor uch martadan keyin umuman tanilmay qoldi.
+94 Juda mayda boʻlinsa, ish sekinlashadi
+95 Bitta ish uch boʻlakka ajratilganda, topshirish eslatmalari 6 tadan 18 taga koʻpaydi. Bu raqamlar tushuntirish uchun misol.
+97 Ozgina inson yordami natijani oʻzgartiradi
+98 AI faqat oʻz natijasidan qayta oʻrgansa, asta-sekin bir tomonga qotib qoladi. Inson ozgina aralashganda, ikkala tajriba ham yana jonlandi.
+99 Rasmlarni ajratuvchi AI toʻgʻri topgan ulush
+100 Yolgʻiz oʻrganish
+101 Inson bilan
+102 Oʻn marta takrorlangandan keyingi natija. Har safar qayta koʻrish, yangi yorliq va ikkilantirgan rasmni soʻrash uchun 5 tadan, jami 15 ta rasm qoʻshildi. 0% boʻlgan Doktor ham 77.0% gacha qaytdi.
+103 Chizuvchi AIda saqlangan yuzlar xilma-xilligi
+106 Yigirma marta takrorlangandan keyin, boshlangʻich xilma-xillikni 100% deb olib oʻlchangan qiymat. Yangi rasm 10%, inson tanlagan rasm 20%, boʻsh joy qidirish 5% aralashtirildi.
+107 Qoʻl yetishmasa, <b>eng ikkilantirgan 5 ta rasmdan</b> soʻrashni boshlaymiz. Shuning oʻzi 68.6% ni 83.0% ga koʻtardi.
+108 1-zal bilan birga oʻqish
+109 1-zal bitta rasmni qanday soʻrashni, 2-zal esa rasmlar koʻpayganda ularni qanday ajratish va tuzatishni koʻrsatadi. Amalda ish shu tartibda davom etadi.
+110 Soʻrash usulini tanlaymiz.|Joylashuvni tuzilma sxemasiga, tuygʻu va chizish uslubini matnga topshiramiz.|1-zal xulosasi
+111 Yoqqan rasmni qismlarga ajratib oʻqiymiz.|Holat, soch, kamera va yorugʻlik, kiyim, ifoda kabi qismlarga ajratib yozamiz va soʻrov matniga aylantiramiz.|Tasvir yaratishni tuzilma orqali tushunish
+112 Misollarga qarab mashq qilamiz.|Har bir rasmning tahlil yozuvi, soʻrov matni va natijasini solishtiramiz.|Bitta rasmning tuzilma tahlili
+113 Rasmlar yigʻilganda 2-zal usullaridan foydalanamiz.|Takroriy rasmlarni oʻchiramiz, ajralib turganini topamiz va bittadan joyni tuzatamiz.|Ish boʻyicha tavsiya
+114 1-zal xulosasini koʻrish|2-zal mundarijasini koʻrish
+115 Bu natijalarni oʻqiganda nimaga eʼtibor berish kerak
+116 Bular laboratoriya personajlari bilan qilingan kichik tajribalar. Boshqa rasmlarda yoki katta modellarda raqamlar boshqacha boʻlishi mumkin.
+117 Har bir tajribada rasmlar ham, masalalar ham boshqa. Turli qatorlardagi foizlarni oʻzaro solishtirmaymiz.
+118 Qoidaning 79.1% natijasi 537 ta yuzning hammasida, savollar daraxtining 90.0% natijasi alohida ajratilgan sinov rasmlarida oʻlchangan.
+119 Chizish tajribalari laboratoriya yasagan kichik yuz dvigatelida oʻtkazildi. Bozordagi rasm vositalarini bevosita oʻlchagan qiymat emas.
+120 Barcha personajlar kattalar. Personajlarning nomi, tavsifi va rasmlaridan mualliflik huquqi egasi Ahn Sangsun ruxsatisiz foydalanib boʻlmaydi.
+121 2-zal mundarijasi|Tasniflash qismi|Yaratish qismi|Nazoratsiz oʻrganish qismi
+c Tasniflash qismi {n} da koʻrish
+g Yaratish qismi {n} da koʻrish
+u Nazoratsiz oʻrganish, 7-qismda koʻrish
+E Tajribada
+C Ehtiyot boʻling
