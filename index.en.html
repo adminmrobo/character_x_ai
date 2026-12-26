@@ -41,32 +41,15 @@ function mount(){if(document.getElementById('i18nSel'))return;
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Character × AI — Image Creation with AI Model Algorithms</title>
-<style>
-:root{--ink:#1b2330;--muted:#5c6b7a;--navy:#1f3a5f;--teal:#0f8f84;--line:#dfe4ea;--soft:#f4f6f9}
-*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.7}
-.wrap{max-width:980px;margin:0 auto;padding:0 20px}
-header{padding:48px 0 20px;border-bottom:1px solid var(--line)}
-h1{font-size:30px;margin:0 0 6px;color:var(--navy)}h2{font-size:22px;color:var(--navy);margin:36px 0 10px}
-.sub{color:var(--muted);margin:0}.by{font-size:14px;color:var(--muted);margin-top:10px}
-.tracks{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0}
-.track{border:1px solid var(--line);border-radius:12px;padding:18px}
-.track h3{margin:0 0 4px;font-size:19px}.track p{margin:0;color:var(--muted);font-size:15px}
-.track ol{margin:10px 0 0;padding-left:20px;font-size:15px}
-.badge{display:inline-block;font-size:12px;padding:2px 8px;border-radius:20px;background:var(--soft);color:var(--muted);margin-left:6px}
-.panel{border:2px solid var(--navy);border-radius:14px;padding:16px;margin:16px 0}
-.s3-views{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-bottom:6px}
-.s3-svg{width:100%;height:auto;display:block;cursor:grab;touch-action:none;background:#fff}
-.s3-svg:focus{outline:2px solid var(--teal);outline-offset:2px}
-button{font:inherit;font-size:14px;padding:6px 12px;border:1.5px solid var(--navy);background:#fff;color:var(--navy);border-radius:8px;cursor:pointer}
-button.on,button:hover{background:var(--navy);color:#fff}
-.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;font-size:14px}
-.ctl label{display:inline-flex;gap:4px;align-items:center}
-.out{background:var(--soft);border-radius:10px;padding:10px 14px;margin-top:10px;font-size:15px}
-.out b{color:#e8590c}
-.note{font-size:14px;color:var(--muted)}
-footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;font-size:13px;color:var(--muted)}
-@media(max-width:640px){.tracks{grid-template-columns:1fr}h1{font-size:24px}}
-</style>
+<link rel="stylesheet" href="assets/home/home.css">
+
+<meta name="description" content="Image Creation with AI Model Algorithms — The Eye That Sorts and the Hand That Draws">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Character × AI">
+<meta property="og:description" content="Image Creation with AI Model Algorithms — The Eye That Sorts and the Hand That Draws">
+<meta property="og:image" content="https://adminmrobo.github.io/character_x_ai/assets/home/og.jpg">
+<meta property="og:url" content="https://adminmrobo.github.io/character_x_ai/index.en.html">
+<meta name="twitter:card" content="summary_large_image">
 
 <!-- lab-kg:head -->
 <meta name="citation_title" content="Character × AI — Image Creation with AI Model Algorithms">
@@ -81,19 +64,22 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;font
 <style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
 <body>
 <header><div class="wrap">
-<h1>Character × AI</h1>
+<h1 class="px">Character × AI</h1>
 <p class="sub">Image Creation with AI Model Algorithms — The Eye That Sorts and the Hand That Draws</p>
 <p class="by">Written by Ahn Sangsun (CEO, M-Robo Inc.) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">About the author</a> · v1.0 (2026-12-01) · Illustrations are being added one by one</p>
+<div class="duo"><a class="trk c" href="https://adminmrobo.github.io/character_x_ai_classify/"><img src="assets/home/track_c.webp" width="1200" height="675" alt=""><span class="trk-t"><b>Classification Track · The Eye that sorts</b><i>6 episodes complete</i></span><span class="trk-d">Gather, sort, and review</span></a><a class="trk g" href="https://adminmrobo.github.io/character_x_ai_generate/"><img src="assets/home/track_g.webp" width="1200" height="675" alt=""><span class="trk-t"><b>Generation Track · The Hand that draws</b><i>6 episodes complete</i></span><span class="trk-d">Shrink, restore, and draw</span></a></div>
 </div></header>
 <main class="wrap">
-<p>You can't keep drawing characters just by memorizing formulas. Together with the assistant Haru, AbaBot trains <b>the Eye that sorts</b> and <b>the Hand that draws</b>, in the order AI actually learns. Each episode runs a small engine right on the page that really sorts and draws pictures using that learning method.</p>
-<div class="tracks">
-<div class="track"><h3><a href="https://adminmrobo.github.io/character_x_ai_classify/">Classification Track · The Eye that sorts</a><span class="badge">6 episodes complete</span></h3><p>Gather, sort, and review</p>
-<ol start="0"><li><a href="https://adminmrobo.github.io/character_x_ai_classify/00_rule/">RULE BASE — Sorting by Rules</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/01_unsupervised/">Unsupervised & Self-supervised — Gathering and Organizing</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/02_supervised/">Supervised Learning — Building a Classifier</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/03_reinforcement/">Reinforcement Learning — What to Ask First and How to Review</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/04_agent/">Agents — The Review Agent</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/05_self_improve/">Self-improvement — When You Trust Only Your Own Judgment</a></li></ol></div>
-<div class="track"><h3><a href="https://adminmrobo.github.io/character_x_ai_generate/">Generation Track · The Hand that draws</a><span class="badge">6 episodes complete</span></h3><p>Shrink, restore, and draw</p>
-<ol start="0"><li><a href="https://adminmrobo.github.io/character_x_ai_generate/00_rule/">RULE BASE — Assembling and Drawing by Rules</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/">Unsupervised & Self-supervised — Drawing with a Face Engine</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/02_supervised/">Supervised Learning — Drawing from Labels, From Noise to Picture</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/">Reinforcement Learning — Redrawing by Correction</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/04_agent/">Agents — The Production Agent</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/05_self_improve/">Self-improvement — When You Feed Back Only Your Own Pictures</a></li></ol></div>
-</div>
-<p class="note">Reading order: Classification 0 → Generation 0 → Classification 1 → Generation 1 → … → Classification 5 → Generation 5. For the same number, read the Classification episode first, which looks at pictures through numbers and features.</p>
+<p class="lead">You can't keep drawing characters just by memorizing formulas. Together with the assistant Haru, AbaBot trains <b>the Eye that sorts</b> and <b>the Hand that draws</b>, in the order AI actually learns. Each episode runs a small engine right on the page that really sorts and draws pictures using that learning method.</p>
+<p class="order">Reading order: Classification 0 → Generation 0 → Classification 1 → Generation 1 → … → Classification 5 → Generation 5. For the same number, read the Classification episode first, which looks at pictures through numbers and features.</p>
+<ol class="eps" start="0">
+<li><h3><span class="num">0</span>RULE BASE</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/00_rule/"><img src="assets/home/c0.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Classification 0</em><b>Sorting by Rules</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/00_rule/"><img src="assets/home/g0.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Generation 0</em><b>Assembling and Drawing by Rules</b></span></a></div></li>
+<li><h3><span class="num">1</span>Unsupervised & Self-supervised</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/01_unsupervised/"><img src="assets/home/c1.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Classification 1</em><b>Gathering and Organizing</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/"><img src="assets/home/g1.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Generation 1</em><b>Drawing with a Face Engine</b></span></a></div></li>
+<li><h3><span class="num">2</span>Supervised Learning</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/02_supervised/"><img src="assets/home/c2.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Classification 2</em><b>Building a Classifier</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/02_supervised/"><img src="assets/home/g2.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Generation 2</em><b>Drawing from Labels, From Noise to Picture</b></span></a></div></li>
+<li><h3><span class="num">3</span>Reinforcement Learning</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/03_reinforcement/"><img src="assets/home/c3.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Classification 3</em><b>What to Ask First and How to Review</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/"><img src="assets/home/g3.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Generation 3</em><b>Redrawing by Correction</b></span></a></div></li>
+<li><h3><span class="num">4</span>Agents</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/04_agent/"><img src="assets/home/c4.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Classification 4</em><b>The Review Agent</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/04_agent/"><img src="assets/home/g4.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Generation 4</em><b>The Production Agent</b></span></a></div></li>
+<li><h3><span class="num">5</span>Self-improvement</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/05_self_improve/"><img src="assets/home/c5.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Classification 5</em><b>When You Trust Only Your Own Judgment</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/05_self_improve/"><img src="assets/home/g5.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Generation 5</em><b>When You Feed Back Only Your Own Pictures</b></span></a></div></li>
+</ol>
 
 <h2>Preview — How do 1,447 lab pictures gather without labels?</h2>
 <p>We measured 1,447 lab pictures (nine people, labels hidden) with a pretrained image feature extractor (ResNet-50) and placed them in 3D space. The axes were not chosen by people: they are actual calculations that reduce 2,048 features to the directions of widest spread. Only 170 cards are shown; the rest are dots.</p>
@@ -113,17 +99,17 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;font
 </div>
 <p class="note">Drag or swipe with a finger to rotate. With the keyboard, click the picture and then use the arrow keys. Grouping uses k-means (9 groups, started with a fixed seed); labels are used only for scoring.</p>
 <h2>The ending of the series — the two tracks meet at the same lesson</h2>
-<p>In Classification 5, when the classifier was retrained only on labels it had assigned itself, the early mistakes hardened and the rare person (the Doctor) disappeared (without intervention, 68.6% at generation 10, 0% Doctor recognition). In Generation 5, when the engine fed back only the plausible faces it had drawn itself, the spread of faces shrank to 43.3% and the sunset area emptied. In both episodes, mixing in a small amount of human input — asking about confusing pictures, mixing in new data, choosing rare cases, exploring empty areas — widened things again (Classification 5: 87.6%, Doctor 77.0%; Generation 5: spread 87.8%, 28 sunset pictures).</p>
-<p>Automation handles the repetition; people bring in new data, protect the rare cases, and decide where to place the next person. Formulas, maps, classifiers, and agents are all tools. These numbers are working tips from small experiments in each episode, and they should be read together with their conditions (when feeding back only one's own results, and when there is no human judgment or new data).</p>
-<table style="width:100%;border-collapse:collapse;font-size:14px;margin:12px 0">
-<tr style="background:var(--soft)"><th style="text-align:left;padding:6px">No.</th><th style="text-align:left;padding:6px">Learning method</th><th style="text-align:left;padding:6px">What the Classification track made</th><th style="text-align:left;padding:6px">What the Generation track made</th></tr>
-<tr><td style="padding:6px">0</td><td>Rules</td><td>Hair-color rule classifier</td><td>Part-assembly engine</td></tr>
-<tr><td style="padding:6px">1</td><td>Unsupervised & self-supervised</td><td>Organizing engine (fingerprints, clusters, odd pictures)</td><td>Face engine (shrink and restore, empty spots)</td></tr>
-<tr><td style="padding:6px">2</td><td>Supervised learning</td><td>Classifiers (logistic, nearest neighbor, trees, small neural network)</td><td>Label averaging, contrastive learning, small diffusion engine</td></tr>
-<tr><td style="padding:6px">3</td><td>Reinforcement learning</td><td>Choosing engines (active learning, slot machine, Q-learning)</td><td>Correcting painter (preference score, reward hacking, penalties)</td></tr>
-<tr><td style="padding:6px">4</td><td>Agent</td><td>Review agent</td><td>Production agent</td></tr>
-<tr><td style="padding:6px">5</td><td>Self-improvement</td><td>Fake-label generational experiment</td><td>Self-feedback generational experiment</td></tr>
-</table>
+<div class="end"><img src="assets/home/ending.webp" width="1000" height="562" loading="lazy" alt=""><div><p>In Classification 5, when the classifier was retrained only on labels it had assigned itself, the early mistakes hardened and the rare person (the Doctor) disappeared (without intervention, 68.6% at generation 10, 0% Doctor recognition). In Generation 5, when the engine fed back only the plausible faces it had drawn itself, the spread of faces shrank to 43.3% and the sunset area emptied. In both episodes, mixing in a small amount of human input — asking about confusing pictures, mixing in new data, choosing rare cases, exploring empty areas — widened things again (Classification 5: 87.6%, Doctor 77.0%; Generation 5: spread 87.8%, 28 sunset pictures).</p>
+<p>Automation handles the repetition; people bring in new data, protect the rare cases, and decide where to place the next person. Formulas, maps, classifiers, and agents are all tools. These numbers are working tips from small experiments in each episode, and they should be read together with their conditions (when feeding back only one's own results, and when there is no human judgment or new data).</p></div></div>
+<div class="tbl"><table>
+<tr><th>No.</th><th>Learning method</th><th>What the Classification track made</th><th>What the Generation track made</th></tr>
+<tr><td>0</td><td>Rules</td><td>Hair-color rule classifier</td><td>Part-assembly engine</td></tr>
+<tr><td>1</td><td>Unsupervised & self-supervised</td><td>Organizing engine (fingerprints, clusters, odd pictures)</td><td>Face engine (shrink and restore, empty spots)</td></tr>
+<tr><td>2</td><td>Supervised learning</td><td>Classifiers (logistic, nearest neighbor, trees, small neural network)</td><td>Label averaging, contrastive learning, small diffusion engine</td></tr>
+<tr><td>3</td><td>Reinforcement learning</td><td>Choosing engines (active learning, slot machine, Q-learning)</td><td>Correcting painter (preference score, reward hacking, penalties)</td></tr>
+<tr><td>4</td><td>Agent</td><td>Review agent</td><td>Production agent</td></tr>
+<tr><td>5</td><td>Self-improvement</td><td>Fake-label generational experiment</td><td>Self-feedback generational experiment</td></tr>
+</table></div>
 </main>
 <!-- lab-kg:body -->
 <section class="kgx kgx-sec" id="kg"><div class="kgx-wrap">

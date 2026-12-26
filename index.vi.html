@@ -41,32 +41,15 @@ function mount(){if(document.getElementById('i18nSel'))return;
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nhân vật × AI — Quy trình tạo hình ảnh bằng thuật toán mô hình AI</title>
-<style>
-:root{--ink:#1b2330;--muted:#5c6b7a;--navy:#1f3a5f;--teal:#0f8f84;--line:#dfe4ea;--soft:#f4f6f9}
-*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.7}
-.wrap{max-width:980px;margin:0 auto;padding:0 20px}
-header{padding:48px 0 20px;border-bottom:1px solid var(--line)}
-h1{font-size:30px;margin:0 0 6px;color:var(--navy)}h2{font-size:22px;color:var(--navy);margin:36px 0 10px}
-.sub{color:var(--muted);margin:0}.by{font-size:14px;color:var(--muted);margin-top:10px}
-.tracks{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0}
-.track{border:1px solid var(--line);border-radius:12px;padding:18px}
-.track h3{margin:0 0 4px;font-size:19px}.track p{margin:0;color:var(--muted);font-size:15px}
-.track ol{margin:10px 0 0;padding-left:20px;font-size:15px}
-.badge{display:inline-block;font-size:12px;padding:2px 8px;border-radius:20px;background:var(--soft);color:var(--muted);margin-left:6px}
-.panel{border:2px solid var(--navy);border-radius:14px;padding:16px;margin:16px 0}
-.s3-views{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-bottom:6px}
-.s3-svg{width:100%;height:auto;display:block;cursor:grab;touch-action:none;background:#fff}
-.s3-svg:focus{outline:2px solid var(--teal);outline-offset:2px}
-button{font:inherit;font-size:14px;padding:6px 12px;border:1.5px solid var(--navy);background:#fff;color:var(--navy);border-radius:8px;cursor:pointer}
-button.on,button:hover{background:var(--navy);color:#fff}
-.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;font-size:14px}
-.ctl label{display:inline-flex;gap:4px;align-items:center}
-.out{background:var(--soft);border-radius:10px;padding:10px 14px;margin-top:10px;font-size:15px}
-.out b{color:#e8590c}
-.note{font-size:14px;color:var(--muted)}
-footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;font-size:13px;color:var(--muted)}
-@media(max-width:640px){.tracks{grid-template-columns:1fr}h1{font-size:24px}}
-</style>
+<link rel="stylesheet" href="assets/home/home.css">
+
+<meta name="description" content="Quy trình tạo hình ảnh bằng thuật toán mô hình AI — Đôi mắt phân loại và bàn tay vẽ">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nhân vật × AI">
+<meta property="og:description" content="Quy trình tạo hình ảnh bằng thuật toán mô hình AI — Đôi mắt phân loại và bàn tay vẽ">
+<meta property="og:image" content="https://adminmrobo.github.io/character_x_ai/assets/home/og.jpg">
+<meta property="og:url" content="https://adminmrobo.github.io/character_x_ai/index.vi.html">
+<meta name="twitter:card" content="summary_large_image">
 
 <!-- lab-kg:head -->
 <meta name="citation_title" content="Nhân vật × AI — Quy trình tạo hình ảnh bằng thuật toán mô hình AI">
@@ -84,16 +67,19 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;font
 <h1>Nhân vật × AI</h1>
 <p class="sub">Quy trình tạo hình ảnh bằng thuật toán mô hình AI — Đôi mắt phân loại và bàn tay vẽ</p>
 <p class="by">Viết bởi Ahn Sangsun (Giám đốc điều hành M-Robo) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">Giới thiệu tác giả</a> · v1.0 (2026-12-01) · Hình ảnh đang được bổ sung dần</p>
+<div class="duo"><a class="trk c" href="https://adminmrobo.github.io/character_x_ai_classify/"><img src="assets/home/track_c.webp" width="1200" height="675" alt=""><span class="trk-t"><b>Phần phân loại · Đôi mắt phân loại</b><i>Hoàn thành 6 bài</i></span><span class="trk-d">Thu thập, phân loại, kiểm tra</span></a><a class="trk g" href="https://adminmrobo.github.io/character_x_ai_generate/"><img src="assets/home/track_g.webp" width="1200" height="675" alt=""><span class="trk-t"><b>Phần sinh ảnh · Bàn tay vẽ</b><i>Hoàn thành 6 bài</i></span><span class="trk-d">Thu nhỏ, phục hồi, vẽ</span></a></div>
 </div></header>
 <main class="wrap">
-<p>Chỉ học công thức thì không thể tiếp tục vẽ nhân vật. Cùng trợ lý Haru, AbaBot sẽ luyện <b>đôi mắt phân loại</b> và <b>bàn tay vẽ</b> theo đúng thứ tự AI thực sự học. Mỗi bài, bạn có thể chạy ngay trên trang các động cơ nhỏ thực sự phân loại và vẽ hình theo cách học ấy.</p>
-<div class="tracks">
-<div class="track"><h3><a href="https://adminmrobo.github.io/character_x_ai_classify/">Phần phân loại · Đôi mắt phân loại</a><span class="badge">Hoàn thành 6 bài</span></h3><p>Thu thập, phân loại, kiểm tra</p>
-<ol start="0"><li><a href="https://adminmrobo.github.io/character_x_ai_classify/00_rule/">RULE BASE — Phân loại bằng quy tắc</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/01_unsupervised/">Không giám sát · tự giám sát — Gom và sắp xếp</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/02_supervised/">Học có giám sát — Xây dựng bộ phân biệt</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/03_reinforcement/">Học tăng cường — Nên hỏi gì trước và kiểm tra thế nào</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/04_agent/">Tác nhân — Tác nhân kiểm tra</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/05_self_improve/">Tự cải thiện — Nếu chỉ tin vào phán đoán của chính mình</a></li></ol></div>
-<div class="track"><h3><a href="https://adminmrobo.github.io/character_x_ai_generate/">Phần sinh ảnh · Bàn tay vẽ</a><span class="badge">Hoàn thành 6 bài</span></h3><p>Thu nhỏ, phục hồi, vẽ</p>
-<ol start="0"><li><a href="https://adminmrobo.github.io/character_x_ai_generate/00_rule/">RULE BASE — Lắp ghép và vẽ bằng quy tắc</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/">Không giám sát · tự giám sát — Vẽ bằng động cơ khuôn mặt</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/02_supervised/">Học có giám sát — Vẽ theo nhãn, từ nhiễu thành hình</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/">Học tăng cường — Sửa lại khi vẽ</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/04_agent/">Tác nhân — Tác nhân sản xuất</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/05_self_improve/">Tự cải thiện — Nếu chỉ nạp lại tranh của chính mình</a></li></ol></div>
-</div>
-<p class="note">Thứ tự đọc: Phân loại 0 → Sinh ảnh 0 → Phân loại 1 → Sinh ảnh 1 → … → Phân loại 5 → Sinh ảnh 5. Với cùng một số, hãy đọc phần phân loại trước, vì nó nhìn hình ảnh qua con số và đặc trưng.</p>
+<p class="lead">Chỉ học công thức thì không thể tiếp tục vẽ nhân vật. Cùng trợ lý Haru, AbaBot sẽ luyện <b>đôi mắt phân loại</b> và <b>bàn tay vẽ</b> theo đúng thứ tự AI thực sự học. Mỗi bài, bạn có thể chạy ngay trên trang các động cơ nhỏ thực sự phân loại và vẽ hình theo cách học ấy.</p>
+<p class="order">Thứ tự đọc: Phân loại 0 → Sinh ảnh 0 → Phân loại 1 → Sinh ảnh 1 → … → Phân loại 5 → Sinh ảnh 5. Với cùng một số, hãy đọc phần phân loại trước, vì nó nhìn hình ảnh qua con số và đặc trưng.</p>
+<ol class="eps" start="0">
+<li><h3><span class="num">0</span>RULE BASE</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/00_rule/"><img src="assets/home/c0.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Phân loại 0</em><b>Phân loại bằng quy tắc</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/00_rule/"><img src="assets/home/g0.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Sinh ảnh 0</em><b>Lắp ghép và vẽ bằng quy tắc</b></span></a></div></li>
+<li><h3><span class="num">1</span>Không giám sát · tự giám sát</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/01_unsupervised/"><img src="assets/home/c1.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Phân loại 1</em><b>Gom và sắp xếp</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/"><img src="assets/home/g1.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Sinh ảnh 1</em><b>Vẽ bằng động cơ khuôn mặt</b></span></a></div></li>
+<li><h3><span class="num">2</span>Học có giám sát</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/02_supervised/"><img src="assets/home/c2.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Phân loại 2</em><b>Xây dựng bộ phân biệt</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/02_supervised/"><img src="assets/home/g2.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Sinh ảnh 2</em><b>Vẽ theo nhãn, từ nhiễu thành hình</b></span></a></div></li>
+<li><h3><span class="num">3</span>Học tăng cường</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/03_reinforcement/"><img src="assets/home/c3.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Phân loại 3</em><b>Nên hỏi gì trước và kiểm tra thế nào</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/"><img src="assets/home/g3.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Sinh ảnh 3</em><b>Sửa lại khi vẽ</b></span></a></div></li>
+<li><h3><span class="num">4</span>Tác nhân</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/04_agent/"><img src="assets/home/c4.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Phân loại 4</em><b>Tác nhân kiểm tra</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/04_agent/"><img src="assets/home/g4.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Sinh ảnh 4</em><b>Tác nhân sản xuất</b></span></a></div></li>
+<li><h3><span class="num">5</span>Tự cải thiện</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/05_self_improve/"><img src="assets/home/c5.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Phân loại 5</em><b>Nếu chỉ tin vào phán đoán của chính mình</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/05_self_improve/"><img src="assets/home/g5.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Sinh ảnh 5</em><b>Nếu chỉ nạp lại tranh của chính mình</b></span></a></div></li>
+</ol>
 
 <h2>Xem trước — 1.447 tranh của phòng nghiên cứu sẽ tự gom nhóm thế nào khi không có nhãn?</h2>
 <p>1.447 tranh của phòng nghiên cứu (chín nhân vật, nhãn được ẩn) được đo bằng bộ trích xuất đặc trưng ảnh đã huấn luyện sẵn (ResNet-50) rồi đặt vào không gian ba chiều. Các trục không do con người chọn; đây là kết quả tính toán thực, nén 2.048 đặc trưng về các hướng trải rộng nhất. Thẻ chỉ hiện 170 tranh, phần còn lại là điểm.</p>
@@ -113,17 +99,17 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;font
 </div>
 <p class="note">Kéo hoặc vuốt bằng ngón tay để xoay. Với bàn phím, bấm vào tranh rồi dùng phím mũi tên. Gom nhóm bằng k-trung bình (9 nhóm, khởi đầu với hạt giống cố định); nhãn chỉ dùng để chấm điểm.</p>
 <h2>Kết thúc loạt bài — Hai nhánh gặp nhau ở cùng một bài học</h2>
-<p>Ở phân loại 5, khi bộ phân biệt chỉ học lại từ nhãn do chính nó gán, lỗi ban đầu bị cố định và nhân vật hiếm (Tiến sĩ) biến mất (không xử lý, 10 thế hệ đạt 68,6%, nhận đúng Tiến sĩ 0%). Ở sinh ảnh 5, khi động cơ chỉ nạp lại những khuôn mặt trông hợp lý do chính nó vẽ, độ đa dạng khuôn mặt co lại còn 43,3% và chỗ ánh hoàng hôn bị trống. Cả hai bài đều phục hồi khi thêm một chút tay người — hỏi về tranh khó phân biệt, trộn dữ liệu mới, chọn những mẫu hiếm, khám phá vùng trống — (phân loại 5: 87,6% · Tiến sĩ 77,0%; sinh ảnh 5: đa dạng 87,8% · 28 tranh hoàng hôn).</p>
-<p>Tự động hóa đảm nhiệm việc lặp lại; còn đưa dữ liệu mới vào, giữ lại những mẫu hiếm, và quyết định đặt nhân vật tiếp theo ở đâu thì con người suy nghĩ. Công thức, nhãn, bộ phân biệt, tác nhân đều là công cụ. Các con số này là kinh nghiệm làm việc rút ra từ thí nghiệm nhỏ của từng bài, và cần đọc cùng điều kiện của chúng (khi chỉ nạp lại kết quả của chính mình, và khi không có phán đoán của con người hay dữ liệu mới).</p>
-<table style="width:100%;border-collapse:collapse;font-size:14px;margin:12px 0">
-<tr style="background:var(--soft)"><th style="text-align:left;padding:6px">Số</th><th style="text-align:left;padding:6px">Phương pháp học</th><th style="text-align:left;padding:6px">Thứ phần phân loại tạo ra</th><th style="text-align:left;padding:6px">Thứ phần sinh ảnh tạo ra</th></tr>
-<tr><td style="padding:6px">0</td><td>Quy tắc</td><td>Bộ phân loại quy tắc màu tóc</td><td>Động cơ lắp ghép bộ phận</td></tr>
-<tr><td style="padding:6px">1</td><td>Không giám sát · tự giám sát</td><td>Động cơ sắp xếp (dấu vân tay, nhóm, tranh bất thường)</td><td>Động cơ khuôn mặt (nén rồi phục hồi, chỗ trống)</td></tr>
-<tr><td style="padding:6px">2</td><td>Học có giám sát</td><td>Bộ phân biệt (hồi quy logistic, láng giềng, cây, mạng nơ-ron nhỏ)</td><td>Trung bình theo nhãn, học đối chiếu, động cơ khuếch tán nhỏ</td></tr>
-<tr><td style="padding:6px">3</td><td>Học tăng cường</td><td>Động cơ chọn lựa (học chủ động, máy đánh bạc, Q-learning)</td><td>Người sửa tranh (điểm ưa thích, hack phần thưởng, phạt)</td></tr>
-<tr><td style="padding:6px">4</td><td>Tác nhân</td><td>Tác nhân kiểm tra</td><td>Tác nhân sản xuất</td></tr>
-<tr><td style="padding:6px">5</td><td>Tự cải thiện</td><td>Thí nghiệm thế hệ với nhãn giả</td><td>Thí nghiệm thế hệ nạp lại tranh tự tạo</td></tr>
-</table>
+<div class="end"><img src="assets/home/ending.webp" width="1000" height="562" loading="lazy" alt=""><div><p>Ở phân loại 5, khi bộ phân biệt chỉ học lại từ nhãn do chính nó gán, lỗi ban đầu bị cố định và nhân vật hiếm (Tiến sĩ) biến mất (không xử lý, 10 thế hệ đạt 68,6%, nhận đúng Tiến sĩ 0%). Ở sinh ảnh 5, khi động cơ chỉ nạp lại những khuôn mặt trông hợp lý do chính nó vẽ, độ đa dạng khuôn mặt co lại còn 43,3% và chỗ ánh hoàng hôn bị trống. Cả hai bài đều phục hồi khi thêm một chút tay người — hỏi về tranh khó phân biệt, trộn dữ liệu mới, chọn những mẫu hiếm, khám phá vùng trống — (phân loại 5: 87,6% · Tiến sĩ 77,0%; sinh ảnh 5: đa dạng 87,8% · 28 tranh hoàng hôn).</p>
+<p>Tự động hóa đảm nhiệm việc lặp lại; còn đưa dữ liệu mới vào, giữ lại những mẫu hiếm, và quyết định đặt nhân vật tiếp theo ở đâu thì con người suy nghĩ. Công thức, nhãn, bộ phân biệt, tác nhân đều là công cụ. Các con số này là kinh nghiệm làm việc rút ra từ thí nghiệm nhỏ của từng bài, và cần đọc cùng điều kiện của chúng (khi chỉ nạp lại kết quả của chính mình, và khi không có phán đoán của con người hay dữ liệu mới).</p></div></div>
+<div class="tbl"><table>
+<tr><th>Số</th><th>Phương pháp học</th><th>Thứ phần phân loại tạo ra</th><th>Thứ phần sinh ảnh tạo ra</th></tr>
+<tr><td>0</td><td>Quy tắc</td><td>Bộ phân loại quy tắc màu tóc</td><td>Động cơ lắp ghép bộ phận</td></tr>
+<tr><td>1</td><td>Không giám sát · tự giám sát</td><td>Động cơ sắp xếp (dấu vân tay, nhóm, tranh bất thường)</td><td>Động cơ khuôn mặt (nén rồi phục hồi, chỗ trống)</td></tr>
+<tr><td>2</td><td>Học có giám sát</td><td>Bộ phân biệt (hồi quy logistic, láng giềng, cây, mạng nơ-ron nhỏ)</td><td>Trung bình theo nhãn, học đối chiếu, động cơ khuếch tán nhỏ</td></tr>
+<tr><td>3</td><td>Học tăng cường</td><td>Động cơ chọn lựa (học chủ động, máy đánh bạc, Q-learning)</td><td>Người sửa tranh (điểm ưa thích, hack phần thưởng, phạt)</td></tr>
+<tr><td>4</td><td>Tác nhân</td><td>Tác nhân kiểm tra</td><td>Tác nhân sản xuất</td></tr>
+<tr><td>5</td><td>Tự cải thiện</td><td>Thí nghiệm thế hệ với nhãn giả</td><td>Thí nghiệm thế hệ nạp lại tranh tự tạo</td></tr>
+</table></div>
 </main>
 <!-- lab-kg:body -->
 <section class="kgx kgx-sec" id="kg"><div class="kgx-wrap">

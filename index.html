@@ -41,32 +41,15 @@ function mount(){if(document.getElementById('i18nSel'))return;
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업</title>
-<style>
-:root{--ink:#1b2330;--muted:#5c6b7a;--navy:#1f3a5f;--teal:#0f8f84;--line:#dfe4ea;--soft:#f4f6f9}
-*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.7}
-.wrap{max-width:980px;margin:0 auto;padding:0 20px}
-header{padding:48px 0 20px;border-bottom:1px solid var(--line)}
-h1{font-size:30px;margin:0 0 6px;color:var(--navy)}h2{font-size:22px;color:var(--navy);margin:36px 0 10px}
-.sub{color:var(--muted);margin:0}.by{font-size:14px;color:var(--muted);margin-top:10px}
-.tracks{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0}
-.track{border:1px solid var(--line);border-radius:12px;padding:18px}
-.track h3{margin:0 0 4px;font-size:19px}.track p{margin:0;color:var(--muted);font-size:15px}
-.track ol{margin:10px 0 0;padding-left:20px;font-size:15px}
-.badge{display:inline-block;font-size:12px;padding:2px 8px;border-radius:20px;background:var(--soft);color:var(--muted);margin-left:6px}
-.panel{border:2px solid var(--navy);border-radius:14px;padding:16px;margin:16px 0}
-.s3-views{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-bottom:6px}
-.s3-svg{width:100%;height:auto;display:block;cursor:grab;touch-action:none;background:#fff}
-.s3-svg:focus{outline:2px solid var(--teal);outline-offset:2px}
-button{font:inherit;font-size:14px;padding:6px 12px;border:1.5px solid var(--navy);background:#fff;color:var(--navy);border-radius:8px;cursor:pointer}
-button.on,button:hover{background:var(--navy);color:#fff}
-.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;font-size:14px}
-.ctl label{display:inline-flex;gap:4px;align-items:center}
-.out{background:var(--soft);border-radius:10px;padding:10px 14px;margin-top:10px;font-size:15px}
-.out b{color:#e8590c}
-.note{font-size:14px;color:var(--muted)}
-footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;font-size:13px;color:var(--muted)}
-@media(max-width:640px){.tracks{grid-template-columns:1fr}h1{font-size:24px}}
-</style>
+<link rel="stylesheet" href="assets/home/home.css">
+
+<meta name="description" content="인공지능 모델 알고리즘을 활용한 이미지 제작 작업 — 가르는 눈과 그리는 손">
+<meta property="og:type" content="website">
+<meta property="og:title" content="캐릭터 × 인공지능">
+<meta property="og:description" content="인공지능 모델 알고리즘을 활용한 이미지 제작 작업 — 가르는 눈과 그리는 손">
+<meta property="og:image" content="https://adminmrobo.github.io/character_x_ai/assets/home/og.jpg">
+<meta property="og:url" content="https://adminmrobo.github.io/character_x_ai/">
+<meta name="twitter:card" content="summary_large_image">
 
 <!-- lab-kg:head -->
 <meta name="citation_title" content="캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업">
@@ -81,19 +64,22 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;font
 </head>
 <body>
 <header><div class="wrap">
-<h1>캐릭터 × 인공지능</h1>
+<h1 class="px">캐릭터 × 인공지능</h1>
 <p class="sub">인공지능 모델 알고리즘을 활용한 이미지 제작 작업 — 가르는 눈과 그리는 손</p>
 <p class="by">글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a> · v1.0(2026-12-01) · 그림은 차례로 채우는 중</p>
+<div class="duo"><a class="trk c" href="https://adminmrobo.github.io/character_x_ai_classify/"><img src="assets/home/track_c.webp" width="1200" height="675" alt=""><span class="trk-t"><b>분류편 · 가르는 눈</b><i>6편 완성</i></span><span class="trk-d">모으고, 가르고, 검수한다</span></a><a class="trk g" href="https://adminmrobo.github.io/character_x_ai_generate/"><img src="assets/home/track_g.webp" width="1200" height="675" alt=""><span class="trk-t"><b>생성편 · 그리는 손</b><i>6편 완성</i></span><span class="trk-d">줄이고, 되살리고, 그린다</span></a></div>
 </div></header>
 <main class="wrap">
-<p>공식만 외워서는 캐릭터를 계속 그릴 수 없습니다. 주판봇은 조수 하루와 함께, AI가 실제로 배우는 순서대로 <b>가르는 눈</b>과 <b>그리는 손</b>을 함께 수련합니다. 편마다 그 학습 방식으로 그림을 실제로 가르고 그리는 작은 엔진을 페이지 안에서 돌려 봅니다.</p>
-<div class="tracks">
-<div class="track"><h3><a href="https://adminmrobo.github.io/character_x_ai_classify/">분류편 · 가르는 눈</a><span class="badge">6편 완성</span></h3><p>모으고, 가르고, 검수한다</p>
-<ol start="0"><li><a href="https://adminmrobo.github.io/character_x_ai_classify/00_rule/">RULE BASE — 규칙으로 가르기</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/01_unsupervised/">비지도·자기지도 — 모아서 정리하기</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/02_supervised/">지도학습 — 판별기 만들기</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/03_reinforcement/">강화학습 — 무엇부터 물어보고 검수할까</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/04_agent/">에이전트 — 검수 에이전트</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/05_self_improve/">자기 개선 — 자기 판정만 믿으면</a></li></ol></div>
-<div class="track"><h3><a href="https://adminmrobo.github.io/character_x_ai_generate/">생성편 · 그리는 손</a><span class="badge">6편 완성</span></h3><p>줄이고, 되살리고, 그린다</p>
-<ol start="0"><li><a href="https://adminmrobo.github.io/character_x_ai_generate/00_rule/">RULE BASE — 규칙으로 조립해 그리기</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/">비지도·자기지도 — 얼굴 엔진으로 그리기</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/02_supervised/">지도학습 — 이름표로 그리기, 노이즈에서 그림으로</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/">강화학습 — 고쳐 그리기</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/04_agent/">에이전트 — 제작 에이전트</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/05_self_improve/">자기 개선 — 자기 그림만 되먹이면</a></li></ol></div>
-</div>
-<p class="note">읽는 순서: 분류 0 → 생성 0 → 분류 1 → 생성 1 → … → 분류 5 → 생성 5. 같은 번호에서는 그림을 숫자와 특징으로 보는 분류편을 먼저 읽습니다.</p>
+<p class="lead">공식만 외워서는 캐릭터를 계속 그릴 수 없습니다. 주판봇은 조수 하루와 함께, AI가 실제로 배우는 순서대로 <b>가르는 눈</b>과 <b>그리는 손</b>을 함께 수련합니다. 편마다 그 학습 방식으로 그림을 실제로 가르고 그리는 작은 엔진을 페이지 안에서 돌려 봅니다.</p>
+<p class="order">읽는 순서: 분류 0 → 생성 0 → 분류 1 → 생성 1 → … → 분류 5 → 생성 5. 같은 번호에서는 그림을 숫자와 특징으로 보는 분류편을 먼저 읽습니다.</p>
+<ol class="eps" start="0">
+<li><h3><span class="num">0</span>RULE BASE</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/00_rule/"><img src="assets/home/c0.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>분류 0</em><b>규칙으로 가르기</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/00_rule/"><img src="assets/home/g0.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>생성 0</em><b>규칙으로 조립해 그리기</b></span></a></div></li>
+<li><h3><span class="num">1</span>비지도·자기지도</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/01_unsupervised/"><img src="assets/home/c1.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>분류 1</em><b>모아서 정리하기</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/"><img src="assets/home/g1.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>생성 1</em><b>얼굴 엔진으로 그리기</b></span></a></div></li>
+<li><h3><span class="num">2</span>지도학습</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/02_supervised/"><img src="assets/home/c2.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>분류 2</em><b>판별기 만들기</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/02_supervised/"><img src="assets/home/g2.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>생성 2</em><b>이름표로 그리기, 노이즈에서 그림으로</b></span></a></div></li>
+<li><h3><span class="num">3</span>강화학습</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/03_reinforcement/"><img src="assets/home/c3.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>분류 3</em><b>무엇부터 물어보고 검수할까</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/"><img src="assets/home/g3.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>생성 3</em><b>고쳐 그리기</b></span></a></div></li>
+<li><h3><span class="num">4</span>에이전트</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/04_agent/"><img src="assets/home/c4.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>분류 4</em><b>검수 에이전트</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/04_agent/"><img src="assets/home/g4.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>생성 4</em><b>제작 에이전트</b></span></a></div></li>
+<li><h3><span class="num">5</span>자기 개선</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/05_self_improve/"><img src="assets/home/c5.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>분류 5</em><b>자기 판정만 믿으면</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/05_self_improve/"><img src="assets/home/g5.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>생성 5</em><b>자기 그림만 되먹이면</b></span></a></div></li>
+</ol>
 
 <h2>먼저 보기 — 연구실 그림 1,447장은 이름표 없이 어떻게 모일까</h2>
 <p>연구실 그림 1,447장(아홉 인물, 이름표는 숨김)을 미리 학습된 이미지 특징 추출기(ResNet-50)로 재서 3차원 공간에 놓았습니다. 축은 사람이 정하지 않았고, 특징 2,048개를 가장 넓게 퍼진 방향으로 줄인 실제 계산값입니다. 카드는 170장만 보이고 나머지는 점입니다.</p>
@@ -113,17 +99,17 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;font
 </div>
 <p class="note">끌거나 손가락으로 밀면 돌아갑니다. 키보드는 그림을 누른 뒤 화살표 키를 씁니다. 무리 짓기는 k-평균(무리 9개, 정해진 씨앗으로 시작), 이름표는 채점에만 씁니다.</p>
 <h2>시리즈의 결말 — 두 트랙이 같은 교훈으로 만난다</h2>
-<p>분류 5에서는 판별기가 스스로 붙인 이름표로만 다시 배우자 처음 실수가 굳고 드문 인물(박사)이 사라졌습니다(처방 없이 10세대 68.6%, 박사 맞힘 0%). 생성 5에서는 엔진이 자기가 그린 얼굴 가운데 그럴듯한 것만 되먹이자 얼굴의 퍼짐이 43.3%로 오그라들고 노을 자리가 비었습니다. 두 편 모두 사람 손을 조금 섞으면 — 헷갈리는 그림 묻기, 새 자료 섞기, 드문 것 고르기, 빈 곳 탐험 — 다시 넓어졌습니다(분류 5: 87.6% · 박사 77.0%, 생성 5: 퍼짐 87.8% · 노을 자리 28장).</p>
-<p>자동화는 되풀이를 맡고, 새 자료를 들이고 드문 것을 지키고 다음 인물을 어디에 세울지는 사람이 고민합니다. 공식도, 지도도, 판별기도, 에이전트도 다 도구입니다. 이 숫자들은 각 편의 작은 실험에서 나온 작업 요령이며, 조건(자기 결과만 되먹일 때, 사람 판단과 새 자료가 없을 때)을 함께 읽어야 합니다.</p>
-<table style="width:100%;border-collapse:collapse;font-size:14px;margin:12px 0">
-<tr style="background:var(--soft)"><th style="text-align:left;padding:6px">번호</th><th style="text-align:left;padding:6px">학습 방식</th><th style="text-align:left;padding:6px">분류편이 만든 것</th><th style="text-align:left;padding:6px">생성편이 만든 것</th></tr>
-<tr><td style="padding:6px">0</td><td>규칙</td><td>머리 색 규칙 판정기</td><td>부품 조립 엔진</td></tr>
-<tr><td style="padding:6px">1</td><td>비지도·자기지도</td><td>정리 엔진(지문·무리·이상한 그림)</td><td>얼굴 엔진(줄였다 되살리기, 빈 자리)</td></tr>
-<tr><td style="padding:6px">2</td><td>지도학습</td><td>판별기(로지스틱·이웃·나무·작은 신경망)</td><td>이름표 평균·대조 학습·작은 확산 엔진</td></tr>
-<tr><td style="padding:6px">3</td><td>강화학습</td><td>고르는 엔진(능동학습·슬롯머신·Q-러닝)</td><td>고치는 화가(선호 점수·보상 해킹·벌점)</td></tr>
-<tr><td style="padding:6px">4</td><td>에이전트</td><td>검수 에이전트</td><td>제작 에이전트</td></tr>
-<tr><td style="padding:6px">5</td><td>자기 개선</td><td>가짜 이름표 세대 실험</td><td>자기 그림 되먹이기 세대 실험</td></tr>
-</table>
+<div class="end"><img src="assets/home/ending.webp" width="1000" height="562" loading="lazy" alt=""><div><p>분류 5에서는 판별기가 스스로 붙인 이름표로만 다시 배우자 처음 실수가 굳고 드문 인물(박사)이 사라졌습니다(처방 없이 10세대 68.6%, 박사 맞힘 0%). 생성 5에서는 엔진이 자기가 그린 얼굴 가운데 그럴듯한 것만 되먹이자 얼굴의 퍼짐이 43.3%로 오그라들고 노을 자리가 비었습니다. 두 편 모두 사람 손을 조금 섞으면 — 헷갈리는 그림 묻기, 새 자료 섞기, 드문 것 고르기, 빈 곳 탐험 — 다시 넓어졌습니다(분류 5: 87.6% · 박사 77.0%, 생성 5: 퍼짐 87.8% · 노을 자리 28장).</p>
+<p>자동화는 되풀이를 맡고, 새 자료를 들이고 드문 것을 지키고 다음 인물을 어디에 세울지는 사람이 고민합니다. 공식도, 지도도, 판별기도, 에이전트도 다 도구입니다. 이 숫자들은 각 편의 작은 실험에서 나온 작업 요령이며, 조건(자기 결과만 되먹일 때, 사람 판단과 새 자료가 없을 때)을 함께 읽어야 합니다.</p></div></div>
+<div class="tbl"><table>
+<tr><th>번호</th><th>학습 방식</th><th>분류편이 만든 것</th><th>생성편이 만든 것</th></tr>
+<tr><td>0</td><td>규칙</td><td>머리 색 규칙 판정기</td><td>부품 조립 엔진</td></tr>
+<tr><td>1</td><td>비지도·자기지도</td><td>정리 엔진(지문·무리·이상한 그림)</td><td>얼굴 엔진(줄였다 되살리기, 빈 자리)</td></tr>
+<tr><td>2</td><td>지도학습</td><td>판별기(로지스틱·이웃·나무·작은 신경망)</td><td>이름표 평균·대조 학습·작은 확산 엔진</td></tr>
+<tr><td>3</td><td>강화학습</td><td>고르는 엔진(능동학습·슬롯머신·Q-러닝)</td><td>고치는 화가(선호 점수·보상 해킹·벌점)</td></tr>
+<tr><td>4</td><td>에이전트</td><td>검수 에이전트</td><td>제작 에이전트</td></tr>
+<tr><td>5</td><td>자기 개선</td><td>가짜 이름표 세대 실험</td><td>자기 그림 되먹이기 세대 실험</td></tr>
+</table></div>
 </main>
 <!-- lab-kg:body -->
 <section class="kgx kgx-sec" id="kg"><div class="kgx-wrap">

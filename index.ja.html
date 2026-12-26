@@ -41,32 +41,15 @@ function mount(){if(document.getElementById('i18nSel'))return;
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>キャラクター × AI — AIモデルのアルゴリズムを活用した画像制作作業</title>
-<style>
-:root{--ink:#1b2330;--muted:#5c6b7a;--navy:#1f3a5f;--teal:#0f8f84;--line:#dfe4ea;--soft:#f4f6f9}
-*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.7}
-.wrap{max-width:980px;margin:0 auto;padding:0 20px}
-header{padding:48px 0 20px;border-bottom:1px solid var(--line)}
-h1{font-size:30px;margin:0 0 6px;color:var(--navy)}h2{font-size:22px;color:var(--navy);margin:36px 0 10px}
-.sub{color:var(--muted);margin:0}.by{font-size:14px;color:var(--muted);margin-top:10px}
-.tracks{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0}
-.track{border:1px solid var(--line);border-radius:12px;padding:18px}
-.track h3{margin:0 0 4px;font-size:19px}.track p{margin:0;color:var(--muted);font-size:15px}
-.track ol{margin:10px 0 0;padding-left:20px;font-size:15px}
-.badge{display:inline-block;font-size:12px;padding:2px 8px;border-radius:20px;background:var(--soft);color:var(--muted);margin-left:6px}
-.panel{border:2px solid var(--navy);border-radius:14px;padding:16px;margin:16px 0}
-.s3-views{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-bottom:6px}
-.s3-svg{width:100%;height:auto;display:block;cursor:grab;touch-action:none;background:#fff}
-.s3-svg:focus{outline:2px solid var(--teal);outline-offset:2px}
-button{font:inherit;font-size:14px;padding:6px 12px;border:1.5px solid var(--navy);background:#fff;color:var(--navy);border-radius:8px;cursor:pointer}
-button.on,button:hover{background:var(--navy);color:#fff}
-.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;font-size:14px}
-.ctl label{display:inline-flex;gap:4px;align-items:center}
-.out{background:var(--soft);border-radius:10px;padding:10px 14px;margin-top:10px;font-size:15px}
-.out b{color:#e8590c}
-.note{font-size:14px;color:var(--muted)}
-footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;font-size:13px;color:var(--muted)}
-@media(max-width:640px){.tracks{grid-template-columns:1fr}h1{font-size:24px}}
-</style>
+<link rel="stylesheet" href="assets/home/home.css">
+
+<meta name="description" content="AIモデルのアルゴリズムを活用した画像制作作業 — 見分ける目と描く手">
+<meta property="og:type" content="website">
+<meta property="og:title" content="キャラクター × AI">
+<meta property="og:description" content="AIモデルのアルゴリズムを活用した画像制作作業 — 見分ける目と描く手">
+<meta property="og:image" content="https://adminmrobo.github.io/character_x_ai/assets/home/og.jpg">
+<meta property="og:url" content="https://adminmrobo.github.io/character_x_ai/index.ja.html">
+<meta name="twitter:card" content="summary_large_image">
 
 <!-- lab-kg:head -->
 <meta name="citation_title" content="キャラクター × AI — AIモデルのアルゴリズムを活用した画像制作作業">
@@ -84,16 +67,19 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;font
 <h1>キャラクター × AI</h1>
 <p class="sub">AIモデルのアルゴリズムを活用した画像制作作業 — 見分ける目と描く手</p>
 <p class="by">文 · Ahn Sangsun（株式会社M-Robo 代表） · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">著者紹介</a> · v1.0(2026-12-01) · 図は順次追加中</p>
+<div class="duo"><a class="trk c" href="https://adminmrobo.github.io/character_x_ai_classify/"><img src="assets/home/track_c.webp" width="1200" height="675" alt=""><span class="trk-t"><b>分類編 · 見分ける目</b><i>6編完成</i></span><span class="trk-d">集めて、分けて、検収する</span></a><a class="trk g" href="https://adminmrobo.github.io/character_x_ai_generate/"><img src="assets/home/track_g.webp" width="1200" height="675" alt=""><span class="trk-t"><b>生成編 · 描く手</b><i>6編完成</i></span><span class="trk-d">削り、復元し、描く</span></a></div>
 </div></header>
 <main class="wrap">
-<p>公式を暗記するだけでは、キャラクターを描き続けることはできません。アバボットは助手のハルとともに、AIが実際に学ぶ順番どおりに<b>見分ける目</b>と<b>描く手</b>を一緒に鍛えます。各編では、その学習方法で実際に絵を見分けたり描いたりする小さなエンジンをページ上で動かしてみます。</p>
-<div class="tracks">
-<div class="track"><h3><a href="https://adminmrobo.github.io/character_x_ai_classify/">分類編 · 見分ける目</a><span class="badge">6編完成</span></h3><p>集めて、分けて、検収する</p>
-<ol start="0"><li><a href="https://adminmrobo.github.io/character_x_ai_classify/00_rule/">RULE BASE — ルールで分ける</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/01_unsupervised/">教師なし・自己教師あり — 集めて整理する</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/02_supervised/">教師あり学習 — 判別器を作る</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/03_reinforcement/">強化学習 — 何から尋ねて検収するか</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/04_agent/">エージェント — 検収エージェント</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/05_self_improve/">自己改善 — 自分の判定だけを信じると</a></li></ol></div>
-<div class="track"><h3><a href="https://adminmrobo.github.io/character_x_ai_generate/">生成編 · 描く手</a><span class="badge">6編完成</span></h3><p>削り、復元し、描く</p>
-<ol start="0"><li><a href="https://adminmrobo.github.io/character_x_ai_generate/00_rule/">RULE BASE — ルールで組み立てて描く</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/">教師なし・自己教師あり — 顔エンジンで描く</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/02_supervised/">教師あり学習 — ラベルで描く、ノイズから絵へ</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/">強化学習 — 描き直して直す</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/04_agent/">エージェント — 制作エージェント</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/05_self_improve/">自己改善 — 自分の絵だけを送り返すと</a></li></ol></div>
-</div>
-<p class="note">読む順番：分類 0 → 生成 0 → 分類 1 → 生成 1 → … → 分類 5 → 生成 5。同じ番号では、絵を数字と特徴として見る分類編を先に読みます。</p>
+<p class="lead">公式を暗記するだけでは、キャラクターを描き続けることはできません。アバボットは助手のハルとともに、AIが実際に学ぶ順番どおりに<b>見分ける目</b>と<b>描く手</b>を一緒に鍛えます。各編では、その学習方法で実際に絵を見分けたり描いたりする小さなエンジンをページ上で動かしてみます。</p>
+<p class="order">読む順番：分類 0 → 生成 0 → 分類 1 → 生成 1 → … → 分類 5 → 生成 5。同じ番号では、絵を数字と特徴として見る分類編を先に読みます。</p>
+<ol class="eps" start="0">
+<li><h3><span class="num">0</span>RULE BASE</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/00_rule/"><img src="assets/home/c0.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>分類 0</em><b>ルールで分ける</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/00_rule/"><img src="assets/home/g0.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>生成 0</em><b>ルールで組み立てて描く</b></span></a></div></li>
+<li><h3><span class="num">1</span>教師なし・自己教師あり</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/01_unsupervised/"><img src="assets/home/c1.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>分類 1</em><b>集めて整理する</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/"><img src="assets/home/g1.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>生成 1</em><b>顔エンジンで描く</b></span></a></div></li>
+<li><h3><span class="num">2</span>教師あり学習</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/02_supervised/"><img src="assets/home/c2.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>分類 2</em><b>判別器を作る</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/02_supervised/"><img src="assets/home/g2.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>生成 2</em><b>ラベルで描く、ノイズから絵へ</b></span></a></div></li>
+<li><h3><span class="num">3</span>強化学習</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/03_reinforcement/"><img src="assets/home/c3.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>分類 3</em><b>何から尋ねて検収するか</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/"><img src="assets/home/g3.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>生成 3</em><b>描き直して直す</b></span></a></div></li>
+<li><h3><span class="num">4</span>エージェント</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/04_agent/"><img src="assets/home/c4.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>分類 4</em><b>検収エージェント</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/04_agent/"><img src="assets/home/g4.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>生成 4</em><b>制作エージェント</b></span></a></div></li>
+<li><h3><span class="num">5</span>自己改善</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/05_self_improve/"><img src="assets/home/c5.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>分類 5</em><b>自分の判定だけを信じると</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/05_self_improve/"><img src="assets/home/g5.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>生成 5</em><b>自分の絵だけを送り返すと</b></span></a></div></li>
+</ol>
 
 <h2>先に見る — 研究室の絵1,447枚は、ラベルなしでどう集まるか</h2>
 <p>研究室の絵1,447枚（9人の人物、ラベルは隠しています）を、あらかじめ学習された画像特徴抽出器（ResNet-50）で測り、3次元空間に配置しました。軸は人が決めたものではなく、特徴2,048個を最も広く広がる方向へ縮めた実際の計算値です。カードは170枚だけ表示し、残りは点です。</p>
@@ -113,17 +99,17 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;font
 </div>
 <p class="note">ドラッグするか指で押すと回転します。キーボードは絵をクリックしてから矢印キーを使います。群れ分けはk-平均（群れ9個、決まった種から開始）、ラベルは採点にだけ使います。</p>
 <h2>シリーズの結末 — 二つのトラックが同じ教訓で出会う</h2>
-<p>分類 5では、判別器が自分で付けたラベルだけで再学習すると、最初の誤りが固まり、まれな人物（博士）が消えました（対策なしで10世代68.6%、博士の正解率0%）。生成 5では、エンジンが自分で描いた顔のうちもっともらしいものだけを送り返すと、顔の広がりが43.3%まで縮み、夕焼けの場所が空になりました。どちらの編も、人の手を少し混ぜる — 迷う絵を尋ねる、新しい資料を混ぜる、まれなものを選ぶ、空白を探索する — と再び広がりました（分類 5：87.6% · 博士77.0%、生成 5：広がり87.8% · 夕焼けの場所28枚）。</p>
-<p>自動化は繰り返しを担い、新しい資料を入れ、まれなものを守り、次の人物をどこに置くかは人が考えます。公式も、ラベルも、判別器も、エージェントもすべて道具です。これらの数字は各編の小さな実験から得た作業のコツであり、条件（自分の結果だけを送り返すとき、人の判断と新しい資料がないとき）とともに読む必要があります。</p>
-<table style="width:100%;border-collapse:collapse;font-size:14px;margin:12px 0">
-<tr style="background:var(--soft)"><th style="text-align:left;padding:6px">番号</th><th style="text-align:left;padding:6px">学習方法</th><th style="text-align:left;padding:6px">分類編が作るもの</th><th style="text-align:left;padding:6px">生成編が作るもの</th></tr>
-<tr><td style="padding:6px">0</td><td>ルール</td><td>髪色ルール判定器</td><td>部品組み立てエンジン</td></tr>
-<tr><td style="padding:6px">1</td><td>教師なし・自己教師あり</td><td>整理エンジン（指紋・群れ・おかしな絵）</td><td>顔エンジン（削って復元、空いた場所）</td></tr>
-<tr><td style="padding:6px">2</td><td>教師あり学習</td><td>判別器（ロジスティック・近傍・木・小さなニューラルネット）</td><td>ラベル平均・対照学習・小さな拡散エンジン</td></tr>
-<tr><td style="padding:6px">3</td><td>強化学習</td><td>選ぶエンジン（能動学習・スロットマシン・Q-learning）</td><td>直す画家（好みスコア・報酬ハッキング・罰則）</td></tr>
-<tr><td style="padding:6px">4</td><td>エージェント</td><td>検収エージェント</td><td>制作エージェント</td></tr>
-<tr><td style="padding:6px">5</td><td>自己改善</td><td>偽ラベルの世代実験</td><td>自分の絵を送り返す世代実験</td></tr>
-</table>
+<div class="end"><img src="assets/home/ending.webp" width="1000" height="562" loading="lazy" alt=""><div><p>分類 5では、判別器が自分で付けたラベルだけで再学習すると、最初の誤りが固まり、まれな人物（博士）が消えました（対策なしで10世代68.6%、博士の正解率0%）。生成 5では、エンジンが自分で描いた顔のうちもっともらしいものだけを送り返すと、顔の広がりが43.3%まで縮み、夕焼けの場所が空になりました。どちらの編も、人の手を少し混ぜる — 迷う絵を尋ねる、新しい資料を混ぜる、まれなものを選ぶ、空白を探索する — と再び広がりました（分類 5：87.6% · 博士77.0%、生成 5：広がり87.8% · 夕焼けの場所28枚）。</p>
+<p>自動化は繰り返しを担い、新しい資料を入れ、まれなものを守り、次の人物をどこに置くかは人が考えます。公式も、ラベルも、判別器も、エージェントもすべて道具です。これらの数字は各編の小さな実験から得た作業のコツであり、条件（自分の結果だけを送り返すとき、人の判断と新しい資料がないとき）とともに読む必要があります。</p></div></div>
+<div class="tbl"><table>
+<tr><th>番号</th><th>学習方法</th><th>分類編が作るもの</th><th>生成編が作るもの</th></tr>
+<tr><td>0</td><td>ルール</td><td>髪色ルール判定器</td><td>部品組み立てエンジン</td></tr>
+<tr><td>1</td><td>教師なし・自己教師あり</td><td>整理エンジン（指紋・群れ・おかしな絵）</td><td>顔エンジン（削って復元、空いた場所）</td></tr>
+<tr><td>2</td><td>教師あり学習</td><td>判別器（ロジスティック・近傍・木・小さなニューラルネット）</td><td>ラベル平均・対照学習・小さな拡散エンジン</td></tr>
+<tr><td>3</td><td>強化学習</td><td>選ぶエンジン（能動学習・スロットマシン・Q-learning）</td><td>直す画家（好みスコア・報酬ハッキング・罰則）</td></tr>
+<tr><td>4</td><td>エージェント</td><td>検収エージェント</td><td>制作エージェント</td></tr>
+<tr><td>5</td><td>自己改善</td><td>偽ラベルの世代実験</td><td>自分の絵を送り返す世代実験</td></tr>
+</table></div>
 </main>
 <!-- lab-kg:body -->
 <section class="kgx kgx-sec" id="kg"><div class="kgx-wrap">

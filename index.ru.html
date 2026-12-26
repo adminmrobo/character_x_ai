@@ -41,32 +41,15 @@ function mount(){if(document.getElementById('i18nSel'))return;
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Персонаж × ИИ — рабочая схема создания изображений с помощью моделей и алгоритмов искусственного интеллекта</title>
-<style>
-:root{--ink:#1b2330;--muted:#5c6b7a;--navy:#1f3a5f;--teal:#0f8f84;--line:#dfe4ea;--soft:#f4f6f9}
-*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.7}
-.wrap{max-width:980px;margin:0 auto;padding:0 20px}
-header{padding:48px 0 20px;border-bottom:1px solid var(--line)}
-h1{font-size:30px;margin:0 0 6px;color:var(--navy)}h2{font-size:22px;color:var(--navy);margin:36px 0 10px}
-.sub{color:var(--muted);margin:0}.by{font-size:14px;color:var(--muted);margin-top:10px}
-.tracks{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0}
-.track{border:1px solid var(--line);border-radius:12px;padding:18px}
-.track h3{margin:0 0 4px;font-size:19px}.track p{margin:0;color:var(--muted);font-size:15px}
-.track ol{margin:10px 0 0;padding-left:20px;font-size:15px}
-.badge{display:inline-block;font-size:12px;padding:2px 8px;border-radius:20px;background:var(--soft);color:var(--muted);margin-left:6px}
-.panel{border:2px solid var(--navy);border-radius:14px;padding:16px;margin:16px 0}
-.s3-views{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-bottom:6px}
-.s3-svg{width:100%;height:auto;display:block;cursor:grab;touch-action:none;background:#fff}
-.s3-svg:focus{outline:2px solid var(--teal);outline-offset:2px}
-button{font:inherit;font-size:14px;padding:6px 12px;border:1.5px solid var(--navy);background:#fff;color:var(--navy);border-radius:8px;cursor:pointer}
-button.on,button:hover{background:var(--navy);color:#fff}
-.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;font-size:14px}
-.ctl label{display:inline-flex;gap:4px;align-items:center}
-.out{background:var(--soft);border-radius:10px;padding:10px 14px;margin-top:10px;font-size:15px}
-.out b{color:#e8590c}
-.note{font-size:14px;color:var(--muted)}
-footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;font-size:13px;color:var(--muted)}
-@media(max-width:640px){.tracks{grid-template-columns:1fr}h1{font-size:24px}}
-</style>
+<link rel="stylesheet" href="assets/home/home.css">
+
+<meta name="description" content="Рабочая схема создания изображений с помощью моделей и алгоритмов ИИ — глаз, который различает, и рука, которая рисует">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Персонаж × ИИ">
+<meta property="og:description" content="Рабочая схема создания изображений с помощью моделей и алгоритмов ИИ — глаз, который различает, и рука, которая рисует">
+<meta property="og:image" content="https://adminmrobo.github.io/character_x_ai/assets/home/og.jpg">
+<meta property="og:url" content="https://adminmrobo.github.io/character_x_ai/index.ru.html">
+<meta name="twitter:card" content="summary_large_image">
 
 <!-- lab-kg:head -->
 <meta name="citation_title" content="Персонаж × ИИ — рабочая схема создания изображений с помощью моделей и алгоритмов искусственного интеллекта">
@@ -84,16 +67,19 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;font
 <h1>Персонаж × ИИ</h1>
 <p class="sub">Рабочая схема создания изображений с помощью моделей и алгоритмов ИИ — глаз, который различает, и рука, которая рисует</p>
 <p class="by">Текст · Ahn Sangsun (генеральный директор M-Robo) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">об авторе</a> · v1.0 (2026-12-01) · иллюстрации добавляются по порядку</p>
+<div class="duo"><a class="trk c" href="https://adminmrobo.github.io/character_x_ai_classify/"><img src="assets/home/track_c.webp" width="1200" height="675" alt=""><span class="trk-t"><b>Часть классификации · глаз, который различает</b><i>6 частей готово</i></span><span class="trk-d">Собираем, размечаем, проверяем</span></a><a class="trk g" href="https://adminmrobo.github.io/character_x_ai_generate/"><img src="assets/home/track_g.webp" width="1200" height="675" alt=""><span class="trk-t"><b>Часть генерации · рука, которая рисует</b><i>6 частей готово</i></span><span class="trk-d">Сжимаем, восстанавливаем, рисуем</span></a></div>
 </div></header>
 <main class="wrap">
-<p>Одних формул мало, чтобы продолжать рисовать персонажей. АбаБот вместе с ассистентом Хару тренирует <b>глаз, который различает</b> и <b>руку, которая рисует</b> в том порядке, в котором ИИ действительно учится. В каждой части маленький движок прямо на странице настоящими вычислениями разбирает и рисует картинки этим методом обучения.</p>
-<div class="tracks">
-<div class="track"><h3><a href="https://adminmrobo.github.io/character_x_ai_classify/">Часть классификации · глаз, который различает</a><span class="badge">6 частей готово</span></h3><p>Собираем, размечаем, проверяем</p>
-<ol start="0"><li><a href="https://adminmrobo.github.io/character_x_ai_classify/00_rule/">RULE BASE — различать по правилам</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/01_unsupervised/">Без учителя и самообучение — собрать и упорядочить</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/02_supervised/">Обучение с учителем — построить распознаватель</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/03_reinforcement/">Обучение с подкреплением — что спрашивать первым и что проверять</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/04_agent/">Агент — агент-проверяющий</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_classify/05_self_improve/">Самосовершенствование — если верить только собственным оценкам</a></li></ol></div>
-<div class="track"><h3><a href="https://adminmrobo.github.io/character_x_ai_generate/">Часть генерации · рука, которая рисует</a><span class="badge">6 частей готово</span></h3><p>Сжимаем, восстанавливаем, рисуем</p>
-<ol start="0"><li><a href="https://adminmrobo.github.io/character_x_ai_generate/00_rule/">RULE BASE — собирать и рисовать по правилам</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/">Без учителя и самообучение — рисовать движком лиц</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/02_supervised/">Обучение с учителем — рисовать по меткам, от шума к картинке</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/">Обучение с подкреплением — переделывать рисунок</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/04_agent/">Агент — агент-создатель</a></li><li><a href="https://adminmrobo.github.io/character_x_ai_generate/05_self_improve/">Самосовершенствование — если подавать назад только собственные рисунки</a></li></ol></div>
-</div>
-<p class="note">Порядок чтения: классификация 0 → генерация 0 → классификация 1 → генерация 1 → … → классификация 5 → генерация 5. При одном и том же номере сначала читайте часть классификации, где картинка рассматривается через числа и признаки.</p>
+<p class="lead">Одних формул мало, чтобы продолжать рисовать персонажей. АбаБот вместе с ассистентом Хару тренирует <b>глаз, который различает</b> и <b>руку, которая рисует</b> в том порядке, в котором ИИ действительно учится. В каждой части маленький движок прямо на странице настоящими вычислениями разбирает и рисует картинки этим методом обучения.</p>
+<p class="order">Порядок чтения: классификация 0 → генерация 0 → классификация 1 → генерация 1 → … → классификация 5 → генерация 5. При одном и том же номере сначала читайте часть классификации, где картинка рассматривается через числа и признаки.</p>
+<ol class="eps" start="0">
+<li><h3><span class="num">0</span>RULE BASE</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/00_rule/"><img src="assets/home/c0.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Классификация 0</em><b>различать по правилам</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/00_rule/"><img src="assets/home/g0.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Генерация 0</em><b>собирать и рисовать по правилам</b></span></a></div></li>
+<li><h3><span class="num">1</span>Без учителя и самообучение</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/01_unsupervised/"><img src="assets/home/c1.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Классификация 1</em><b>собрать и упорядочить</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/"><img src="assets/home/g1.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Генерация 1</em><b>рисовать движком лиц</b></span></a></div></li>
+<li><h3><span class="num">2</span>Обучение с учителем</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/02_supervised/"><img src="assets/home/c2.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Классификация 2</em><b>построить распознаватель</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/02_supervised/"><img src="assets/home/g2.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Генерация 2</em><b>рисовать по меткам, от шума к картинке</b></span></a></div></li>
+<li><h3><span class="num">3</span>Обучение с подкреплением</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/03_reinforcement/"><img src="assets/home/c3.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Классификация 3</em><b>что спрашивать первым и что проверять</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/"><img src="assets/home/g3.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Генерация 3</em><b>переделывать рисунок</b></span></a></div></li>
+<li><h3><span class="num">4</span>Агент</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/04_agent/"><img src="assets/home/c4.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Классификация 4</em><b>агент-проверяющий</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/04_agent/"><img src="assets/home/g4.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Генерация 4</em><b>агент-создатель</b></span></a></div></li>
+<li><h3><span class="num">5</span>Самосовершенствование</h3><div class="pair"><a class="ep c" href="https://adminmrobo.github.io/character_x_ai_classify/05_self_improve/"><img src="assets/home/c5.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Классификация 5</em><b>если верить только собственным оценкам</b></span></a><a class="ep g" href="https://adminmrobo.github.io/character_x_ai_generate/05_self_improve/"><img src="assets/home/g5.webp" width="800" height="450" loading="lazy" alt=""><span class="ep-t"><em>Генерация 5</em><b>если подавать назад только собственные рисунки</b></span></a></div></li>
+</ol>
 
 <h2>Сначала посмотрите — как 1 447 рисунков лаборатории соберутся без меток</h2>
 <p>1 447 рисунков лаборатории (девять персонажей, метки скрыты) измерены предобученным экстрактором признаков (ResNet-50) и расставлены в трёхмерном пространстве. Оси не задавал человек: 2 048 признаков сжаты в направления с наибольшим разбросом — это настоящие вычисленные значения. Карточками показаны лишь 170 рисунков, остальные — точки.</p>
@@ -113,17 +99,17 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;font
 </div>
 <p class="note">Тяните или проведите пальцем, чтобы вращать. С клавиатуры: сначала нажмите на рисунок, затем стрелки. Группировка — k-средних (9 групп, фиксированное начальное зерно), метки нужны только для оценки.</p>
 <h2>Финал серии — два трека сходятся к одному выводу</h2>
-<p>В классификации 5 распознаватель переобучали только на собственных метках — первая ошибка закрепилась, редкий персонаж (доктор) исчез (без вмешательства за 10 поколений 68,6%, доктор узнан в 0%). В генерации 5 движок подавал назад только правдоподобные собственные лица — разброс лиц сжался до 43,3%, а место под закат опустело. В обеих частях достаточно немного добавить человеческого участия — спрашивать о запутанных рисунках, подмешивать новые данные, сохранять редкое, исследовать пустые места — и разнообразие возвращалось (классификация 5: 87,6%, доктор 77,0%; генерация 5: разброс 87,8%, 28 закатов).</p>
-<p>Автоматизация берёт на себя повторение, а новые данные, сохранение редкого и решение о том, где ставить следующего персонажа, остаются за человеком. Формулы, карты, распознаватели и агенты — всего лишь инструменты. Эти числа — рабочие приёмы из маленьких экспериментов каждой части, и читать их нужно вместе с условиями (когда подаётся назад только собственный результат, когда нет человеческого суждения и новых данных).</p>
-<table style="width:100%;border-collapse:collapse;font-size:14px;margin:12px 0">
-<tr style="background:var(--soft)"><th style="text-align:left;padding:6px">Номер</th><th style="text-align:left;padding:6px">Метод обучения</th><th style="text-align:left;padding:6px">Что сделано в части классификации</th><th style="text-align:left;padding:6px">Что сделано в части генерации</th></tr>
-<tr><td style="padding:6px">0</td><td>Правила</td><td>Распознаватель по правилам цвета волос</td><td>Сборочный движок из деталей</td></tr>
-<tr><td style="padding:6px">1</td><td>Без учителя и самообучение</td><td>Движок упорядочивания (отпечатки, группы, странные рисунки)</td><td>Движок лиц (сжать и восстановить, пустые места)</td></tr>
-<tr><td style="padding:6px">2</td><td>Обучение с учителем</td><td>Распознаватели (логистическая регрессия, ближайшие соседи, деревья, маленькая нейросеть)</td><td>Средние по меткам, контрастное обучение, маленький диффузионный движок</td></tr>
-<tr><td style="padding:6px">3</td><td>Обучение с подкреплением</td><td>Движок выбора (активное обучение, многорукие бандиты, Q-обучение)</td><td>Переделывающий художник (оценка предпочтений, взлом награды, штрафы)</td></tr>
-<tr><td style="padding:6px">4</td><td>Агент</td><td>Агент-проверяющий</td><td>Агент-создатель</td></tr>
-<tr><td style="padding:6px">5</td><td>Самосовершенствование</td><td>Эксперимент с поколениями на ложных метках</td><td>Эксперимент с поколениями на собственных рисунках</td></tr>
-</table>
+<div class="end"><img src="assets/home/ending.webp" width="1000" height="562" loading="lazy" alt=""><div><p>В классификации 5 распознаватель переобучали только на собственных метках — первая ошибка закрепилась, редкий персонаж (доктор) исчез (без вмешательства за 10 поколений 68,6%, доктор узнан в 0%). В генерации 5 движок подавал назад только правдоподобные собственные лица — разброс лиц сжался до 43,3%, а место под закат опустело. В обеих частях достаточно немного добавить человеческого участия — спрашивать о запутанных рисунках, подмешивать новые данные, сохранять редкое, исследовать пустые места — и разнообразие возвращалось (классификация 5: 87,6%, доктор 77,0%; генерация 5: разброс 87,8%, 28 закатов).</p>
+<p>Автоматизация берёт на себя повторение, а новые данные, сохранение редкого и решение о том, где ставить следующего персонажа, остаются за человеком. Формулы, карты, распознаватели и агенты — всего лишь инструменты. Эти числа — рабочие приёмы из маленьких экспериментов каждой части, и читать их нужно вместе с условиями (когда подаётся назад только собственный результат, когда нет человеческого суждения и новых данных).</p></div></div>
+<div class="tbl"><table>
+<tr><th>Номер</th><th>Метод обучения</th><th>Что сделано в части классификации</th><th>Что сделано в части генерации</th></tr>
+<tr><td>0</td><td>Правила</td><td>Распознаватель по правилам цвета волос</td><td>Сборочный движок из деталей</td></tr>
+<tr><td>1</td><td>Без учителя и самообучение</td><td>Движок упорядочивания (отпечатки, группы, странные рисунки)</td><td>Движок лиц (сжать и восстановить, пустые места)</td></tr>
+<tr><td>2</td><td>Обучение с учителем</td><td>Распознаватели (логистическая регрессия, ближайшие соседи, деревья, маленькая нейросеть)</td><td>Средние по меткам, контрастное обучение, маленький диффузионный движок</td></tr>
+<tr><td>3</td><td>Обучение с подкреплением</td><td>Движок выбора (активное обучение, многорукие бандиты, Q-обучение)</td><td>Переделывающий художник (оценка предпочтений, взлом награды, штрафы)</td></tr>
+<tr><td>4</td><td>Агент</td><td>Агент-проверяющий</td><td>Агент-создатель</td></tr>
+<tr><td>5</td><td>Самосовершенствование</td><td>Эксперимент с поколениями на ложных метках</td><td>Эксперимент с поколениями на собственных рисунках</td></tr>
+</table></div>
 </main>
 <!-- lab-kg:body -->
 <section class="kgx kgx-sec" id="kg"><div class="kgx-wrap">
